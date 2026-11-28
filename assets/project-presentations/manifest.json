@@ -786,5 +786,37 @@
     "audio": false,
     "kind": "Original project recording",
     "src": "assets/project-presentations/project-unity-3d-34370a513e-game.mp4"
+  },
+  "project-recovered-moba-character-study": {
+    "width": 1920,
+    "height": 1200,
+    "kind": "Actual project gameplay recording",
+    "audio": false,
+    "source": "unity-demos/recovered-moba-character-study/index.html",
+    "src": "assets/project-presentations/project-recovered-moba-character-study-game-v2.mp4"
+  },
+  "project-game-kubowania--pac-man": {
+    "width": 566,
+    "height": 566,
+    "kind": "Actual project gameplay recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-pac-man.html",
+    "src": "assets/project-presentations/project-game-kubowania--pac-man-game-v2.mp4"
+  },
+  "project-game-frogger": {
+    "width": 182,
+    "height": 182,
+    "kind": "Actual project gameplay recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-frogger.html",
+    "src": "assets/project-presentations/project-game-frogger-game-v2.mp4"
+  },
+  "project-game-react-tetris-finished": {
+    "width": 1280,
+    "height": 720,
+    "kind": "Actual project gameplay recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-react-tetris-finished.html",
+    "src": "assets/project-presentations/project-game-react-tetris-finished-game-v2.mp4"
   }
 }
