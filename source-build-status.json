@@ -1,0 +1,3472 @@
+{
+  "checked_at": "2026-11-29T06:02:46.702064+00:00",
+  "summary": {
+    "public_dedicated_repositories": 101,
+    "queued_source_uploads": 7,
+    "editor_builds_executed_in_this_check": 0,
+    "source_incomplete": 2,
+    "asset_packs": 2,
+    "project_structure_present": 97,
+    "dependency_setup_required": 2
+  },
+  "scope": "Public source availability, editor project/settings, saved maps/scenes, build metadata, large-asset restoration links and known dependency requirements. This is not an editor compilation or runtime certification.",
+  "projects": [
+    {
+      "id": "project-unreal-e83pkslfgr0",
+      "title": "Castle & Landscape Worlds",
+      "repository": "Ishmael366/Castle-Landscape-Worlds",
+      "url": "https://github.com/Ishmael366/Castle-Landscape-Worlds",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "f1fd26fb314351e7a0a0a8a26e8d0a70c9553973",
+      "files": 277,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Castle-Landscape-Worlds/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "CastleAssets/CastleAssets.uproject",
+          "engine_version": "5.8",
+          "maps": 2,
+          "content_assets": 129,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        },
+        {
+          "descriptor": "IntroUnrealProject/IntroUnrealProject.uproject",
+          "engine_version": "5.8",
+          "maps": 2,
+          "content_assets": 121,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 4,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-a1345341ae",
+      "title": "3D Platform Adventure",
+      "repository": "Ishmael366/3D-Platform-Adventure",
+      "url": "https://github.com/Ishmael366/3D-Platform-Adventure",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "e04d1e0cb2b1132cde93f07fddd6ab8c25308672",
+      "files": 701,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/3D-Platform-Adventure/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "MyPlatformer/MyPlatformer.uproject",
+          "engine_version": "5.3",
+          "maps": 5,
+          "content_assets": 490,
+          "native_modules": [
+            "MyPlatformer"
+          ],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 5,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-0ff416fce5",
+      "title": "First-Person Foundations",
+      "repository": "Ishmael366/Unreal-First-Person-Foundations",
+      "url": "https://github.com/Ishmael366/Unreal-First-Person-Foundations",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "42c113a29818624b2246eef3f18ef577015e0973",
+      "files": 416,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Unreal-First-Person-Foundations/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "FPSgame/BeginnerGameAssets/BeginnerGameAssets.uproject",
+          "engine_version": "5.2",
+          "maps": 0,
+          "content_assets": 42,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        },
+        {
+          "descriptor": "FPSgame/FirstPersonTemplate/FirstPersonTemplate.uproject",
+          "engine_version": "5.2",
+          "maps": 1,
+          "content_assets": 184,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 1,
+      "possible_pointer_files": [],
+      "missing_external_plugins": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-fps-game",
+      "title": "First-Person Shooter",
+      "repository": "Ishmael366/First-Person-Shooter",
+      "url": "https://github.com/Ishmael366/First-Person-Shooter",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "6bc54d5e1988c7e8e90276f6f79d678d82274ea2",
+      "files": 2402,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/First-Person-Shooter/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "FPSTutotial.uproject",
+          "engine_version": "4.26",
+          "maps": 6,
+          "content_assets": 2387,
+          "native_modules": [],
+          "plugins": []
+        }
+      ],
+      "scene_count": 6,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-0a208c359a",
+      "title": "Forest Environment",
+      "repository": "Ishmael366/Unreal-Environment-Practice",
+      "url": "https://github.com/Ishmael366/Unreal-Environment-Practice",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "e2eb77c06abbafaf563bd7845ebf1e71ff925984",
+      "files": 799,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Unreal-Environment-Practice/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "MyProject/MyProject.uproject",
+          "engine_version": "5.3",
+          "maps": 5,
+          "content_assets": 268,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        },
+        {
+          "descriptor": "PracticeProject/PracticeProject.uproject",
+          "engine_version": "5.3",
+          "maps": 4,
+          "content_assets": 394,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 9,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-3b20331e65",
+      "title": "OhScrepler",
+      "repository": "Ishmael366/OhScrepler",
+      "url": "https://github.com/Ishmael366/OhScrepler",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "692d9da0cdba8b51e6881fec83dc3354f2b83f6e",
+      "files": 104,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/OhScrepler/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "OhScrepler.uproject",
+          "engine_version": "5.8",
+          "maps": 2,
+          "content_assets": 88,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 2,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-a1b9f71859",
+      "title": "Two Steps Sideways, One Step Back",
+      "repository": "Ishmael366/Two-Steps-Sideways-One-Step-Back",
+      "url": "https://github.com/Ishmael366/Two-Steps-Sideways-One-Step-Back",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "332f5290484c8b8e39945a18c53b31625fd932d0",
+      "files": 839,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Two-Steps-Sideways-One-Step-Back/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "FugBeature.uproject",
+          "engine_version": "4.27",
+          "maps": 7,
+          "content_assets": 820,
+          "native_modules": [],
+          "plugins": []
+        }
+      ],
+      "scene_count": 7,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-19c23e0607",
+      "title": "Creek Landscape",
+      "repository": "Ishmael366/Unreal-Creek-Landscape",
+      "url": "https://github.com/Ishmael366/Unreal-Creek-Landscape",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "c2eaad7445cd33d22bb86375b9298f99152321e9",
+      "files": 635,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Unreal-Creek-Landscape/archive/HEAD.zip",
+      "external_asset_count": 8,
+      "asset_restore_script": true,
+      "asset_paths": [
+        "Content/PN_interactiveSpruceForest/Textures/MasterTextures/ModelTextures/Bark_N.uasset",
+        "Content/Megascans/Surfaces/Rough_Rock_Wall_2x2_M_tinjdj1bw_surface/Albedo_8K_tinjdj1bw.uasset",
+        "Content/Megascans/Surfaces/Rough_Rock_Wall_2x2_M_tinjdj1bw_surface/Normal_8K_tinjdj1bw.uasset",
+        "Content/Megascans/Surfaces/Weathered_Wood_Slate_Roof_2x2_M_sjelciga_surface/Albedo_8K_sjelciga.uasset",
+        "Content/Megascans/Surfaces/Weathered_Wood_Slate_Roof_2x2_M_sjelciga_surface/Normal_8K_sjelciga.uasset",
+        "Content/Megascans/Surfaces/Grass_Dried_2x2_M_sfjobjpa_surface/Albedo_8K_sfjobjpa.uasset",
+        "Content/Megascans/Surfaces/Grass_Dried_2x2_M_sfjobjpa_surface/Displacement_8K_sfjobjpa.uasset",
+        "Content/Megascans/Surfaces/Grass_Dried_2x2_M_sfjobjpa_surface/Normal_8K_sfjobjpa.uasset"
+      ],
+      "project_roots": [
+        {
+          "descriptor": "CreekLandscape.uproject",
+          "engine_version": "4.26",
+          "maps": 4,
+          "content_assets": 622,
+          "native_modules": [],
+          "plugins": []
+        }
+      ],
+      "scene_count": 4,
+      "possible_pointer_files": [],
+      "missing_external_plugins": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-09585f9fb6",
+      "title": "Creek Environment",
+      "repository": "Ishmael366/Unreal-Creek-Environment",
+      "url": "https://github.com/Ishmael366/Unreal-Creek-Environment",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "51e839782da027cdde08ab7b26b9cbcd3e472ae3",
+      "files": 64,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Unreal-Creek-Environment/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "MyWorld_Sveta.uproject",
+          "engine_version": "5.0",
+          "maps": 5,
+          "content_assets": 50,
+          "native_modules": [],
+          "plugins": [
+            "Bridge",
+            "RigLogic",
+            "LiveLink",
+            "SequencerScripting",
+            "ControlRigSpline",
+            "BlueprintStats",
+            "DatasmithFBXImporter",
+            "PerformanceMonitor",
+            "Reflex",
+            "LiveLinkControlRig",
+            "HDRIBackdrop",
+            "CascadeToNiagaraConverter",
+            "NiagaraSimulationStages"
+          ]
+        }
+      ],
+      "scene_count": 5,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-593a68013a",
+      "title": "Castle & Lighting World",
+      "repository": "Ishmael366/Castle-Lighting-World",
+      "url": "https://github.com/Ishmael366/Castle-Lighting-World",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "2adaabc6fc91905fd68f4ca71ff0952ab1533113",
+      "files": 709,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Castle-Lighting-World/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "SenseiTutorialYT.uproject",
+          "engine_version": "5.4",
+          "maps": 12,
+          "content_assets": 686,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode",
+            "RigLogic"
+          ]
+        }
+      ],
+      "scene_count": 12,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-ce9e554688",
+      "title": "Modular Castle Worlds",
+      "repository": "Ishmael366/Modular-Castle-Worlds",
+      "url": "https://github.com/Ishmael366/Modular-Castle-Worlds",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "68b6e2f0ffecb17a264f69b118ddda2954ffe109",
+      "files": 346,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Modular-Castle-Worlds/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "ModularCastle.uproject",
+          "engine_version": "5.5",
+          "maps": 1,
+          "content_assets": 333,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 1,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-c7e6cdcfe4",
+      "title": "Landscape & Material Worlds",
+      "repository": "Ishmael366/Unreal-Landscape-Materials",
+      "url": "https://github.com/Ishmael366/Unreal-Landscape-Materials",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "9785de9868725d338bce857c60e3d334210e7c90",
+      "files": 411,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Unreal-Landscape-Materials/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "us_landscape_2023.uproject",
+          "engine_version": "5.3",
+          "maps": 7,
+          "content_assets": 396,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 7,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-9467331239",
+      "title": "Rockfall Arena",
+      "repository": "Ishmael366/Rockfall-Arena",
+      "url": "https://github.com/Ishmael366/Rockfall-Arena",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "77718ebfa700e6b4f41c1e303881d64c960302a4",
+      "files": 509,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Rockfall-Arena/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "Rocks.uproject",
+          "engine_version": "5.4",
+          "maps": 4,
+          "content_assets": 494,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 4,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-b31e9fec3f",
+      "title": "Target Arena",
+      "repository": "Ishmael366/Target-Arena",
+      "url": "https://github.com/Ishmael366/Target-Arena",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "77f40a1654c74faf293c9560afdda4fbee26104e",
+      "files": 468,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Target-Arena/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "TargetPracticeGame.uproject",
+          "engine_version": "5.5",
+          "maps": 6,
+          "content_assets": 452,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 6,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-5412fa5bb0",
+      "title": "Island Explorer",
+      "repository": "Ishmael366/Island-Explorer",
+      "url": "https://github.com/Ishmael366/Island-Explorer",
+      "engine": "Unreal",
+      "issues": [
+        "No Unreal map found for LearningProject.uproject"
+      ],
+      "editor_build_tested": false,
+      "commit": "9e77f2b15a85d738e47dc71930bac42deef93d48",
+      "files": 5,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Island-Explorer/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "LearningProject.uproject",
+          "engine_version": "5.1",
+          "maps": 0,
+          "content_assets": 0,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 0,
+      "possible_pointer_files": [],
+      "status": "needs_attention"
+    },
+    {
+      "id": "project-unreal-405e589df1",
+      "title": "World Explorer",
+      "repository": "Ishmael366/World-Explorer",
+      "url": "https://github.com/Ishmael366/World-Explorer",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "202768ee882c50eb105bef5df697e49d82992d60",
+      "files": 451,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/World-Explorer/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "UnrealFiles/UE4Tutorial/UE4Tutorial.uproject",
+          "engine_version": "4.20",
+          "maps": 5,
+          "content_assets": 357,
+          "native_modules": [],
+          "plugins": []
+        }
+      ],
+      "scene_count": 5,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-7ea16c982c",
+      "title": "Key Hunt",
+      "repository": "Ishmael366/Key-Hunt",
+      "url": "https://github.com/Ishmael366/Key-Hunt",
+      "engine": "Unreal",
+      "issues": [
+        "No Unreal map found for ForestGame.uproject"
+      ],
+      "editor_build_tested": false,
+      "commit": "6dc251cffca24122b861049809d89c9e531e841c",
+      "files": 41,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Key-Hunt/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "ForestGame.uproject",
+          "engine_version": "5.4",
+          "maps": 0,
+          "content_assets": 0,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 0,
+      "possible_pointer_files": [],
+      "status": "needs_attention"
+    },
+    {
+      "id": "project-unreal-88954200f5",
+      "title": "Battle Royale",
+      "repository": "Ishmael366/Battle-Royale",
+      "url": "https://github.com/Ishmael366/Battle-Royale",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "4b9582f6b8bd96cf029f2a24c5a7aa4245e6006b",
+      "files": 18974,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Battle-Royale/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "BattleRoyale.uproject",
+          "engine_version": "4.22",
+          "maps": 5,
+          "content_assets": 409,
+          "native_modules": [
+            "BattleRoyale"
+          ],
+          "plugins": []
+        }
+      ],
+      "scene_count": 5,
+      "possible_pointer_files": [],
+      "missing_external_plugins": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-cd79e8b4b5",
+      "title": "Car Racing Game",
+      "repository": "Ishmael366/Car-Racing-Game",
+      "url": "https://github.com/Ishmael366/Car-Racing-Game",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "7dfba90d8e3b619c7db0cf355bad95ee60dccef8",
+      "files": 151,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Car-Racing-Game/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "CarRacingGame.uproject",
+          "engine_version": "5.0",
+          "maps": 1,
+          "content_assets": 69,
+          "native_modules": [],
+          "plugins": [
+            "ChaosVehiclesPlugin"
+          ]
+        }
+      ],
+      "scene_count": 1,
+      "possible_pointer_files": [],
+      "missing_external_plugins": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-06a09ea692",
+      "title": "RPG Adventure",
+      "repository": "Ishmael366/RPG-Adventure",
+      "url": "https://github.com/Ishmael366/RPG-Adventure",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "06caaf0564bbdd9089ec2f9d657d1ef8ce417a94",
+      "files": 274,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/RPG-Adventure/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "RPGProject/RPGProject.uproject",
+          "engine_version": "4.24",
+          "maps": 2,
+          "content_assets": 260,
+          "native_modules": [],
+          "plugins": []
+        }
+      ],
+      "scene_count": 2,
+      "possible_pointer_files": [],
+      "missing_external_plugins": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-4f62c0f045",
+      "title": "First-Person Combat",
+      "repository": "Ishmael366/First-Person-Combat",
+      "url": "https://github.com/Ishmael366/First-Person-Combat",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "59de6c4e416dc453b57017eff234d00023bf2d8e",
+      "files": 486,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/First-Person-Combat/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "FPS1.uproject",
+          "engine_version": "4.27",
+          "maps": 5,
+          "content_assets": 470,
+          "native_modules": [],
+          "plugins": []
+        }
+      ],
+      "scene_count": 5,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-9c68e8c514",
+      "title": "Side Runner",
+      "repository": "Ishmael366/Side-Runner",
+      "url": "https://github.com/Ishmael366/Side-Runner",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "5cfa7da00214800b8c407115d03cd19471d863c3",
+      "files": 385,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Side-Runner/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "SideRunnerCPP.uproject",
+          "engine_version": "4.27",
+          "maps": 5,
+          "content_assets": 337,
+          "native_modules": [
+            "SideRunnerCPP"
+          ],
+          "plugins": [
+            "Text3D"
+          ]
+        }
+      ],
+      "scene_count": 5,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-387e0f5ebf",
+      "title": "World Sandbox",
+      "repository": "Ishmael366/World-Sandbox",
+      "url": "https://github.com/Ishmael366/World-Sandbox",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "1a895f9f430a57ee645a14672f2cf7aae65e6e10",
+      "files": 330,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/World-Sandbox/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "ue5_tutorial.uproject",
+          "engine_version": "5.6",
+          "maps": 5,
+          "content_assets": 306,
+          "native_modules": [
+            "ue5_tutorial"
+          ],
+          "plugins": [
+            "ModelingToolsEditorMode",
+            "LowEntryExtStdLib"
+          ]
+        }
+      ],
+      "scene_count": 5,
+      "possible_pointer_files": [],
+      "missing_external_plugins": [
+        "LowEntryExtStdLib"
+      ],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-22c65fe6f0",
+      "title": "Runner Game",
+      "repository": "Ishmael366/Unreal-Runner-Game",
+      "url": "https://github.com/Ishmael366/Unreal-Runner-Game",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "7acc51e45d1118aa0fe6e2875eed55e51f0362e1",
+      "files": 332,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Unreal-Runner-Game/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "HW_BenMustafa/HW_BenMustafa.uproject",
+          "engine_version": "4.26",
+          "maps": 5,
+          "content_assets": 318,
+          "native_modules": [],
+          "plugins": []
+        }
+      ],
+      "scene_count": 5,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-28df7185ad",
+      "title": "World & Lighting",
+      "repository": "Ishmael366/World-Lighting",
+      "url": "https://github.com/Ishmael366/World-Lighting",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "04a1722c4b25672fb47ef053e60d6f53297d09ae",
+      "files": 698,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/World-Lighting/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "MyProject/MyProject.uproject",
+          "engine_version": "5.0",
+          "maps": 11,
+          "content_assets": 675,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 11,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-033adc2085",
+      "title": "Target Game",
+      "repository": "Ishmael366/Unreal-Target-Game",
+      "url": "https://github.com/Ishmael366/Unreal-Target-Game",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "386a3c711c413796ec87a6b80e2dd23e59ee1f2a",
+      "files": 201,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Unreal-Target-Game/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "slow_is_smooth.uproject",
+          "engine_version": "5.3",
+          "maps": 1,
+          "content_assets": 190,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 1,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-r-hfcpd5eaw",
+      "title": "AI Playground",
+      "repository": "Ishmael366/AI-Playground",
+      "url": "https://github.com/Ishmael366/AI-Playground",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "b32828a5061116b291241c302cad5ca8f53da26f",
+      "files": 269,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/AI-Playground/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "GameAIAssets.uproject",
+          "engine_version": "5.8",
+          "maps": 1,
+          "content_assets": 260,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 1,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-leviathan-axe",
+      "title": "Axe Throw & Recall",
+      "repository": "Ishmael366/Unreal-Leviathan-Axe",
+      "url": "https://github.com/Ishmael366/Unreal-Leviathan-Axe",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "7b6d7e22c837f255766af226e024914fc39a958d",
+      "files": 744,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Unreal-Leviathan-Axe/archive/HEAD.zip",
+      "external_asset_count": 1,
+      "asset_restore_script": true,
+      "asset_paths": [
+        "Saved/StagedBuilds/WindowsNoEditor/KratosAxe_System/Content/Paks/KratosAxe_System-WindowsNoEditor.pak"
+      ],
+      "project_roots": [
+        {
+          "descriptor": "KratosAxe_System.uproject",
+          "engine_version": "4.24",
+          "maps": 2,
+          "content_assets": 57,
+          "native_modules": [],
+          "plugins": []
+        }
+      ],
+      "scene_count": 2,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-compass-radar",
+      "title": "Compass & Radar",
+      "repository": "Ishmael366/Unreal-Compass-Radar",
+      "url": "https://github.com/Ishmael366/Unreal-Compass-Radar",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "c62ca75dd266d0c906d3a1044f5f929737ccd8b9",
+      "files": 73,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Unreal-Compass-Radar/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "Test_SistemaBrujula.uproject",
+          "engine_version": "4.21",
+          "maps": 1,
+          "content_assets": 64,
+          "native_modules": [],
+          "plugins": []
+        }
+      ],
+      "scene_count": 1,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-target-practice",
+      "title": "Target Practice",
+      "repository": "Ishmael366/Unreal-Target-Practice",
+      "url": "https://github.com/Ishmael366/Unreal-Target-Practice",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "2aefc09023cae26c327778cd4f128fc78b57d442",
+      "files": 200,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Unreal-Target-Practice/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "slow_is_smooth.uproject",
+          "engine_version": "5.3",
+          "maps": 1,
+          "content_assets": 190,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 1,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-ccfc152dd3",
+      "title": "Ninja",
+      "repository": "Ishmael366/Ninja",
+      "url": "https://github.com/Ishmael366/Ninja",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "6aaa99d49ff541a768e9287baf80cc91ca5139a5",
+      "files": 805,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Ninja/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "Ninja/game1.uproject",
+          "engine_version": "4.27",
+          "maps": 9,
+          "content_assets": 785,
+          "native_modules": [],
+          "plugins": [
+            "Paper2D"
+          ]
+        }
+      ],
+      "scene_count": 9,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-181951d8a0",
+      "title": "Side Scroller",
+      "repository": "Ishmael366/Side-Scroller",
+      "url": "https://github.com/Ishmael366/Side-Scroller",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "ac90264486221b742a75bf802748dd2f765a977d",
+      "files": 77,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Side-Scroller/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "SideScrollerBP.uproject",
+          "engine_version": "5.5",
+          "maps": 1,
+          "content_assets": 63,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 1,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-d10e4e058e",
+      "title": "SoulConstruct",
+      "repository": "Ishmael366/SoulConstruct",
+      "url": "https://github.com/Ishmael366/SoulConstruct",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "0ffcae8612713fad774848bdf79064221d053098",
+      "files": 2074,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/SoulConstruct/archive/HEAD.zip",
+      "external_asset_count": 66,
+      "asset_restore_script": true,
+      "asset_paths": [
+        "Content/Fab/Old_Gate_variation_2/old_gate_variation_2_texture_0.uasset",
+        "Content/Fab/Old_Gate_variation_2/old_gate_variation_2_texture_2.uasset",
+        "Content/Fab/Stylized_Human_Spine_with_Skull/stylizedhumanspine_texture_0.uasset",
+        "Content/Fab/Poposaurus_vertebrae/scene.uasset",
+        "Content/Fab/mage/textures/Silver_Base_color.uasset",
+        "Content/Fab/mage/textures/Silver_Mixed_AO.uasset",
+        "Content/Fab/mage/textures/Pants_Base_color.uasset",
+        "Content/Fab/mage/textures/Silver_Normal_OpenGL.uasset",
+        "Content/Fab/mage/textures/Pants_Mixed_AO.uasset",
+        "Content/Fab/mage/textures/Pants_Normal_OpenGL.uasset",
+        "Content/Fab/mage/MM_Idle/Driving_MM_Idle.uasset",
+        "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Silver_Base_color.uasset",
+        "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Silver_Mixed_AO.uasset",
+        "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Pants_Base_color.uasset",
+        "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Silver_Normal_OpenGL.uasset",
+        "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Pants_Mixed_AO.uasset",
+        "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Pants_Normal_OpenGL.uasset",
+        "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_what_we_re_made_of_wav.uasset",
+        "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_distorted_core_wav.uasset",
+        "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_horizon_wav.uasset",
+        "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_evading_the_morn_wav.uasset",
+        "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_across_the_hills__you_ll_find_me_wav.uasset",
+        "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_timeliner_wav.uasset",
+        "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_we_try_to_survive_amidst_total_chaos_wav.uasset",
+        "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_end_wav.uasset",
+        "Content/Fab/Megascans/Surfaces/Rocky_Steppe_ulgmbhwn/Medium/T_ulgmbhwn_2K_ORM.uasset",
+        "Content/Fab/Megascans/Surfaces/Rocky_Steppe_ulgmbhwn/Medium/T_ulgmbhwn_2K_B.uasset",
+        "Content/Fab/Megascans/Surfaces/Rocky_Steppe_ulgmbhwn/Medium/T_ulgmbhwn_2K_N.uasset",
+        "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/Medium/T_ueijag3ew_2K_N.uasset",
+        "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/Medium/T_ueijag3ew_2K_B.uasset",
+        "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/Medium/T_ueijag3ew_2K_ORM.uasset",
+        "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/High/T_ueijag3ew_4K_N.uasset",
+        "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/High/T_ueijag3ew_4K_B.uasset",
+        "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/High/T_ueijag3ew_4K_ORM.uasset",
+        "Content/Fab/Megascans/Surfaces/Ground_Rubble_vl3jbbcg/Medium/T_vl3jbbcg_2K_B.uasset",
+        "Content/Fab/Megascans/Surfaces/Ground_Rubble_vl3jbbcg/Medium/T_vl3jbbcg_2K_N.uasset",
+        "Content/Fab/Megascans/Surfaces/Ground_Rubble_vl3jbbcg/Medium/T_vl3jbbcg_2K_ORM.uasset",
+        "Content/Fab/Megascans/Surfaces/Layered_Rock_Cliff_tjtmcg3g/Medium/T_tjtmcg3g_2K_B.uasset",
+        "Content/Fab/Megascans/Surfaces/Layered_Rock_Cliff_tjtmcg3g/Medium/T_tjtmcg3g_2K_N.uasset",
+        "Content/Fab/Megascans/Surfaces/Layered_Rock_Cliff_tjtmcg3g/Medium/T_tjtmcg3g_2K_ORM.uasset",
+        "Content/Fab/Megascans/3D/Large_Nordic_Coastal_Cliff_ulujfanga/Medium/T_ulujfanga_2K_ORM.uasset",
+        "Content/Fab/Megascans/3D/Large_Nordic_Coastal_Cliff_ulujfanga/Medium/T_ulujfanga_2K_B.uasset",
+        "Content/Fab/Megascans/3D/Large_Nordic_Coastal_Cliff_ulujfanga/Medium/T_ulujfanga_2K_N.uasset",
+        "Content/Fab/Megascans/3D/Nordic_Beach_Rock_Formation_vfgkajyga/Medium/T_vfgkajyga_2K_B.uasset",
+        "Content/Fab/Megascans/3D/Nordic_Beach_Rock_Formation_vfgkajyga/Medium/T_vfgkajyga_2K_ORM.uasset",
+        "Content/Fab/Megascans/3D/Nordic_Beach_Rock_Formation_vfgkajyga/Medium/T_vfgkajyga_2K_N.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_ub5tefsda/Medium/T_ub5tefsda_2K_N.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_ub5tefsda/Medium/T_ub5tefsda_2K_B.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_ub5tefsda/Medium/T_ub5tefsda_2K_ORM.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_uchwaffda/Medium/T_uchwaffda_2K_ORM.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_uchwaffda/Medium/T_uchwaffda_2K_B.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_uchwaffda/Medium/T_uchwaffda_2K_N.uasset",
+        "Content/Fab/Megascans/3D/Castle_Stairs_sevuM/Medium/T_sevuM_2K_N.uasset",
+        "Content/Fab/Megascans/3D/Castle_Stairs_sevuM/Medium/T_sevuM_2K_ORM.uasset",
+        "Content/Fab/Megascans/3D/Castle_Stairs_sevuM/Medium/T_sevuM_2K_B.uasset",
+        "Content/Fab/Megascans/3D/Animal_Leg_Bone_vebhfbraa/Medium/T_vebhfbraa_2K_N.uasset",
+        "Content/Fab/Megascans/3D/Animal_Leg_Bone_vebhfbraa/Medium/T_vebhfbraa_2K_B.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_ubjuddqda/Medium/T_ubjuddqda_2K_ORM.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_ubjuddqda/Medium/T_ubjuddqda_2K_B.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_ubjuddqda/Medium/T_ubjuddqda_2K_N.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_ubhvccfda/Medium/T_ubhvccfda_2K_B.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_ubhvccfda/Medium/T_ubhvccfda_2K_ORM.uasset",
+        "Content/Fab/Megascans/3D/Quarry_Cliff_ubhvccfda/Medium/T_ubhvccfda_2K_N.uasset",
+        "Content/Fab/Megascans/Plants/Dead_Shrubs_vdknafgha/Medium/T_vdknafgha_2K_Billboard_N-T.uasset",
+        "Content/LevelPrototyping/Textures/T_sky_01_8k.uasset",
+        "Content/LevelPrototyping/Textures/T_Paint_Normal.uasset"
+      ],
+      "project_roots": [
+        {
+          "descriptor": "SideScrollerBP.uproject",
+          "engine_version": "5.5",
+          "maps": 3,
+          "content_assets": 2121,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode",
+            "MotionTrajectory",
+            "PoseSearch",
+            "MotionWarping",
+            "AnimationWarping",
+            "Chooser",
+            "AnimationLocomotionLibrary"
+          ]
+        }
+      ],
+      "scene_count": 3,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unreal-638db94c48",
+      "title": "Unreal Playground",
+      "repository": "Ishmael366/Unreal-Playground",
+      "url": "https://github.com/Ishmael366/Unreal-Playground",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "0b530067cce0dd3205119dfa40a0508feafd7d18",
+      "files": 84,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Unreal-Playground/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "FirstGame.uproject",
+          "engine_version": "5.0EA",
+          "maps": 1,
+          "content_assets": 63,
+          "native_modules": [],
+          "plugins": [
+            "Bridge"
+          ]
+        }
+      ],
+      "scene_count": 1,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-advanced-combat",
+      "title": "Advanced Combat Systems",
+      "repository": "Ishmael366/Advanced-Combat-Systems",
+      "url": "https://github.com/Ishmael366/Advanced-Combat-Systems",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "c6db20409428be8974feae939bdd7f3c0d875781",
+      "files": 1368,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Advanced-Combat-Systems/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "AGREXport.uproject",
+          "engine_version": "4.26",
+          "maps": 21,
+          "content_assets": 1332,
+          "native_modules": [],
+          "plugins": [
+            "AutoSizeComments",
+            "ElectronicNodes",
+            "GraphFormatter",
+            "ApexDestruction",
+            "EasyBallistics",
+            "PowerIK",
+            "ControlRig",
+            "GPULightmass",
+            "Water",
+            "FullBodyIK",
+            "RLPlugin",
+            "LowEntryExtStdLib",
+            "Prefabricator",
+            "PhysicalLayout"
+          ]
+        }
+      ],
+      "scene_count": 21,
+      "possible_pointer_files": [],
+      "missing_external_plugins": [
+        "AutoSizeComments",
+        "EasyBallistics",
+        "ElectronicNodes",
+        "GraphFormatter",
+        "LowEntryExtStdLib",
+        "PhysicalLayout",
+        "PowerIK",
+        "Prefabricator",
+        "RLPlugin"
+      ],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-action-rpg-study",
+      "title": "Action RPG",
+      "repository": "Ishmael366/Action-RPG",
+      "url": "https://github.com/Ishmael366/Action-RPG",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "c95133ecf0aea7972c85c126ef153fb996a56d47",
+      "files": 99,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Action-RPG/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "ActRPG_AstrumSensei.uproject",
+          "engine_version": "4.25",
+          "maps": 1,
+          "content_assets": 67,
+          "native_modules": [],
+          "plugins": []
+        }
+      ],
+      "scene_count": 1,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-jrpg-study",
+      "title": "Turn-Based RPG",
+      "repository": "Ishmael366/Turn-Based-RPG",
+      "url": "https://github.com/Ishmael366/Turn-Based-RPG",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "3f391f060f75de27287101fbb54dda61e2436ed4",
+      "files": 50,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Turn-Based-RPG/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "JRPGTutorial.uproject",
+          "engine_version": "5.0",
+          "maps": 2,
+          "content_assets": 37,
+          "native_modules": [],
+          "plugins": []
+        }
+      ],
+      "scene_count": 2,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-material-workshop",
+      "title": "Material Workshop",
+      "repository": "Ishmael366/Material-Workshop",
+      "url": "https://github.com/Ishmael366/Material-Workshop",
+      "engine": "Unreal",
+      "issues": [
+        "No Unreal map found for SubstancePainterMat/SubstancePainterMat.uproject"
+      ],
+      "editor_build_tested": false,
+      "commit": "d8de958b3ac049f2d9ce8af4f36267852c7e0bec",
+      "files": 11,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Material-Workshop/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "SubstancePainterMat/SubstancePainterMat.uproject",
+          "engine_version": "5.5",
+          "maps": 0,
+          "content_assets": 1,
+          "native_modules": [],
+          "plugins": [
+            "ModelingToolsEditorMode"
+          ]
+        }
+      ],
+      "scene_count": 0,
+      "possible_pointer_files": [],
+      "status": "needs_attention"
+    },
+    {
+      "id": "project-recovered-monkey-shrine",
+      "title": "Monkey Shrine Environment",
+      "repository": "Ishmael366/Monkey-Shrine-Environment",
+      "url": "https://github.com/Ishmael366/Monkey-Shrine-Environment",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "60faeb1ba1b064ff40771c003fe82cf7211c575f",
+      "files": 110,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Monkey-Shrine-Environment/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "MonkeyShrineAssets/MonkeyShrineAssets.uproject",
+          "engine_version": "5.0",
+          "maps": 0,
+          "content_assets": 24,
+          "native_modules": [],
+          "plugins": [
+            "Bridge"
+          ]
+        },
+        {
+          "descriptor": "UE5LightingProject/UE5LightingProject.uproject",
+          "engine_version": "5.0",
+          "maps": 2,
+          "content_assets": 63,
+          "native_modules": [],
+          "plugins": [
+            "Bridge"
+          ]
+        }
+      ],
+      "scene_count": 2,
+      "possible_pointer_files": [],
+      "missing_external_plugins": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-lighting-workshop",
+      "title": "Lighting Workshop",
+      "repository": "Ishmael366/Lighting-Workshop",
+      "url": "https://github.com/Ishmael366/Lighting-Workshop",
+      "engine": "Unreal",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "592e7286e6668e9554c3a04d2591039ea4907e50",
+      "files": 110,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Lighting-Workshop/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "descriptor": "MonkeyShrineAssets/MonkeyShrineAssets.uproject",
+          "engine_version": "5.0",
+          "maps": 0,
+          "content_assets": 24,
+          "native_modules": [],
+          "plugins": [
+            "Bridge"
+          ]
+        },
+        {
+          "descriptor": "UE5LightingProject/UE5LightingProject.uproject",
+          "engine_version": "5.0",
+          "maps": 2,
+          "content_assets": 63,
+          "native_modules": [],
+          "plugins": [
+            "Bridge"
+          ]
+        }
+      ],
+      "scene_count": 2,
+      "possible_pointer_files": [],
+      "missing_external_plugins": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-wind-meadow",
+      "title": "Wind Meadow",
+      "repository": "Ishmael366/Wind-Meadow",
+      "url": "https://github.com/Ishmael366/Wind-Meadow",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "047b6e4e44f544fd37d9168a967249e57c545dec",
+      "files": 54,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Wind-Meadow/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-forest-survival",
+      "title": "Forest Survival",
+      "repository": "Ishmael366/Forest-Survival",
+      "url": "https://github.com/Ishmael366/Forest-Survival",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "457741a92eb456416d738e67d166926dadceb44a",
+      "files": 57,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Forest-Survival/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-silent-extraction",
+      "title": "Silent Extraction",
+      "repository": "Ishmael366/Silent-Extraction",
+      "url": "https://github.com/Ishmael366/Silent-Extraction",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "10554a861f379525354d5c11aa06b283dbdf8de6",
+      "files": 57,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Silent-Extraction/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-archive-escape",
+      "title": "Archive Escape",
+      "repository": "Ishmael366/Archive-Escape",
+      "url": "https://github.com/Ishmael366/Archive-Escape",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "e3ecd91df49897efd9ee6e1ce140e99d72e2b120",
+      "files": 57,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Archive-Escape/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-sky-island-trail",
+      "title": "Sky Island Trail",
+      "repository": "Ishmael366/Sky-Island-Trail",
+      "url": "https://github.com/Ishmael366/Sky-Island-Trail",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "b8461e6042d4096d94e5553cbda49e5bfffa4f02",
+      "files": 57,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Sky-Island-Trail/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-facility-breach",
+      "title": "Facility Breach",
+      "repository": "Ishmael366/Facility-Breach",
+      "url": "https://github.com/Ishmael366/Facility-Breach",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "22168679fddfeb8517d282d23573dc8b809ed2ba",
+      "files": 57,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Facility-Breach/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-shield-arena",
+      "title": "Shield Arena",
+      "repository": "Ishmael366/Shield-Arena",
+      "url": "https://github.com/Ishmael366/Shield-Arena",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "0e52e8f5a8806acfb01cf93f5cb2bcfe84655e0c",
+      "files": 57,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Shield-Arena/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-neon-vault",
+      "title": "Neon Vault",
+      "repository": "Ishmael366/Neon-Vault",
+      "url": "https://github.com/Ishmael366/Neon-Vault",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "cc790c51c0d049d19a83eb4d23e7ce56d7fb7517",
+      "files": 57,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Neon-Vault/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-shrine-path",
+      "title": "Shrine Path",
+      "repository": "Ishmael366/Shrine-Path",
+      "url": "https://github.com/Ishmael366/Shrine-Path",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "96ba07f7c8aac0bd9b1ae2e3f435a885c2a9d81e",
+      "files": 57,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Shrine-Path/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-lan-arena",
+      "title": "LAN Arena",
+      "repository": "Ishmael366/LAN-Arena",
+      "url": "https://github.com/Ishmael366/LAN-Arena",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "28620627dacce2d63b21538dae9c6ee8dec600f6",
+      "files": 57,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/LAN-Arena/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-castle-relics",
+      "title": "Castle Relics",
+      "repository": "Ishmael366/Castle-Relics",
+      "url": "https://github.com/Ishmael366/Castle-Relics",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "8e1d4836b36a2e6baa10c212e5996bc47af125c9",
+      "files": 57,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Castle-Relics/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-study-sunlit-side-runner",
+      "title": "Sunlit Side Runner",
+      "repository": "Ishmael366/Sunlit-Side-Runner",
+      "url": "https://github.com/Ishmael366/Sunlit-Side-Runner",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "70ecd2c90a5734ab5effa3ffeb015dc34ba606e3",
+      "files": 57,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Sunlit-Side-Runner/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2021.3.33f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-moba-character-study",
+      "title": "MOBA Character Systems",
+      "repository": "Ishmael366/MOBA-Character-Systems",
+      "url": "https://github.com/Ishmael366/MOBA-Character-Systems",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "6ebb7350e8406aa8b38220db578e2ee4b9c2c461",
+      "files": 892,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/MOBA-Character-Systems/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 5,
+          "scripts": 9,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 5,
+      "script_count": 9,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-mad-doctor-study",
+      "title": "Mad Doctor Shooter",
+      "repository": "Ishmael366/Mad-Doctor-Shooter",
+      "url": "https://github.com/Ishmael366/Mad-Doctor-Shooter",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "9e900b1d59dd89f8170551702592c3b75dfa260b",
+      "files": 425,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Mad-Doctor-Shooter/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 1,
+          "scripts": 16,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 16,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-number-guessing-study",
+      "title": "Guess the Number",
+      "repository": "Ishmael366/Guess-the-Number",
+      "url": "https://github.com/Ishmael366/Guess-the-Number",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "6d80f55fc5c4f32ecdb94c98e33f8df883ea64e0",
+      "files": 40,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Guess-the-Number/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 1,
+          "scripts": 2,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 2,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-hangman-study",
+      "title": "Hangman",
+      "repository": "Ishmael366/Hangman",
+      "url": "https://github.com/Ishmael366/Hangman",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "c0483b4dfa0caf50f0c8d39d312aacf507418012",
+      "files": 54,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Hangman/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 1,
+          "scripts": 4,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 4,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-asteroids-course-study",
+      "title": "Asteroids Flight",
+      "repository": "Ishmael366/Asteroids-Flight",
+      "url": "https://github.com/Ishmael366/Asteroids-Flight",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "cde57f140cbc3bee458a31f33564a78dd5f2eb86",
+      "files": 112,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Asteroids-Flight/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 3,
+          "scripts": 16,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 3,
+      "script_count": 16,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-village-dungeons-source",
+      "title": "Village and Dungeons",
+      "repository": "Ishmael366/Village-and-Dungeons",
+      "url": "https://github.com/Ishmael366/Village-and-Dungeons",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "df4412506a0428a484e3445a02cd25c085eb0225",
+      "files": 10881,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Village-and-Dungeons/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 12,
+          "scripts": 64,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 12,
+      "script_count": 64,
+      "possible_pointer_files": [
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/coin_anim_f0.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/coin_anim_f1.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/coin_anim_f2.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/coin_anim_f3.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/doors_frame_top.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/edge.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/tiny_zombie_idle_anim_f2.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/wall_corner_top_left.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/wall_corner_top_right.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/wall_inner_corner_t_top_left.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/wall_inner_corner_t_top_rigth.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/wall_side_mid_left.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/wall_side_mid_right.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/wall_side_top_left.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/wall_side_top_right.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/wall_top_left.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/wall_top_mid.png",
+        "Assets/0x72_DungeonTilesetII_v1.3/frames/wall_top_right.png",
+        "Assets/16x16 RPG Item Pack/Item__02.png",
+        "Assets/16x16 RPG Item Pack/Item__04.png",
+        "Assets/16x16 RPG Item Pack/Item__08.png",
+        "Assets/16x16 RPG Item Pack/Item__12.png",
+        "Assets/16x16 RPG Item Pack/Item__20.png",
+        "Assets/16x16 RPG Item Pack/Item__25.png",
+        "Assets/16x16 RPG Item Pack/Item__55.png",
+        "Assets/16x16 RPG Item Pack/Item__68.png",
+        "Assets/2D Pixel Dungeon Asset Pack/items and trap_animation/coin/coin_3.png",
+        "Assets/2D Pixel Dungeon Asset Pack/items and trap_animation/flamethrower/flamethrower_1_4.png",
+        "Assets/2D Pixel Dungeon Asset Pack/items and trap_animation/flamethrower/flamethrower_2_4.png",
+        "Assets/2D Pixel Dungeon Asset Pack/items and trap_animation/peaks/peaks_3.png",
+        "Assets/MainDungeonSprites_Fixed/frames/coin_anim_f0.png",
+        "Assets/MainDungeonSprites_Fixed/frames/coin_anim_f1.png",
+        "Assets/MainDungeonSprites_Fixed/frames/coin_anim_f2.png",
+        "Assets/MainDungeonSprites_Fixed/frames/coin_anim_f3.png",
+        "Assets/MainDungeonSprites_Fixed/frames/doors_frame_top.png",
+        "Assets/MainDungeonSprites_Fixed/frames/edge.png",
+        "Assets/MainDungeonSprites_Fixed/frames/tiny_zombie_idle_anim_f2.png",
+        "Assets/MainDungeonSprites_Fixed/frames/wall_corner_top_left.png",
+        "Assets/MainDungeonSprites_Fixed/frames/wall_corner_top_right.png",
+        "Assets/MainDungeonSprites_Fixed/frames/wall_inner_corner_t_top_left.png",
+        "Assets/MainDungeonSprites_Fixed/frames/wall_inner_corner_t_top_rigth.png",
+        "Assets/MainDungeonSprites_Fixed/frames/wall_side_mid_left.png",
+        "Assets/MainDungeonSprites_Fixed/frames/wall_side_mid_right.png",
+        "Assets/MainDungeonSprites_Fixed/frames/wall_side_top_left.png",
+        "Assets/MainDungeonSprites_Fixed/frames/wall_side_top_right.png",
+        "Assets/MainDungeonSprites_Fixed/frames/wall_top_left.png",
+        "Assets/MainDungeonSprites_Fixed/frames/wall_top_mid.png",
+        "Assets/MainDungeonSprites_Fixed/frames/wall_top_right.png",
+        "Assets/Square.png",
+        "Assets/Tiny RPG Forest/Artwork/sprites/misc/coin/coin-2.png",
+        "Assets/Tiny RPG Forest/Artwork/sprites/misc/coin/coin-3.png",
+        "Assets/Tiny RPG Forest/Artwork/sprites/misc/coin/coin-4.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/UI/generic-rpg-ui-inventario01.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/UI/generic-rpg-ui-inventario02.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/UI/generic-rpg-ui-inventario03.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/props n decorations/generic-rpg-fence06.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/props n decorations/generic-rpg-fence07.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/props n decorations/generic-rpg-fence13.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/props n decorations/generic-rpg-fish01.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/props n decorations/generic-rpg-fish02.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/props n decorations/generic-rpg-fish03.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/props n decorations/generic-rpg-fish04.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/props n decorations/generic-rpg-grass01.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-Slice.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile-waterfall01.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile01.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile03.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile05.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile11.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile13.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile15.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile17.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile18.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile20.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile22.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile24.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile26.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile28.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile30.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile34.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile38.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile40.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile42.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile51.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile56.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile70.png",
+        "Assets/generic-rpg-pack_v0.3_(alpha-release)_vacaroxa/rpg-pack/tiles/generic-rpg-tile71.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/enemy_afterdead_explosion_anim_f0.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/enemy_afterdead_explosion_anim_f1.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/enemy_afterdead_explosion_anim_f2.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/enemy_afterdead_explosion_anim_f3.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/explosion_anim_f6.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/hit_effect_anim_f0.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/hit_effect_anim_f1.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/hit_effect_anim_f2.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/hit_effect_anim_spritesheet.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/slash_effect_anim_f0.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/slash_effect_anim_f1.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/effects (new)/slash_effect_anim_f2.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/enemies/goblin/goblin_knife.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/floor/floor_10.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/floor/floor_2.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/floor/floor_stair.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/floor/spikes_anim_f0.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/floor/spikes_anim_f1.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/floor/spikes_anim_f2.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/floor/spikes_anim_f3.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/floor/spikes_anim_f4.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/wall/wall_bottom.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/wall/wall_bottom_left.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/wall/wall_top_inner_left.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/wall/wall_top_inner_right.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/wall/wall_top_left.png",
+        "Assets/v1.1 dungeon crawler 16x16 pixel pack/tiles/wall/wall_top_right.png"
+      ],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-zelda-adventure-source",
+      "title": "Top-Down Adventure",
+      "repository": "Ishmael366/Top-Down-Adventure",
+      "url": "https://github.com/Ishmael366/Top-Down-Adventure",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "35e6509a1591ffa25e73dbfded9288e9105f3296",
+      "files": 2250,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Top-Down-Adventure/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 1,
+          "scripts": 8,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 8,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-platformer-study-source",
+      "title": "2D Platformer",
+      "repository": "Ishmael366/2D-Platformer",
+      "url": "https://github.com/Ishmael366/2D-Platformer",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "c6f0688fbbcf132823ccde2362dc36e708a99d7b",
+      "files": 149,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/2D-Platformer/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f3",
+          "scenes": 1,
+          "scripts": 8,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 8,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-bullet-hell-source",
+      "title": "Bullet Hell",
+      "repository": "Ishmael366/Bullet-Hell",
+      "url": "https://github.com/Ishmael366/Bullet-Hell",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "5e50c711d60178d86e350e49faf249351bcf1a7f",
+      "files": 216,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Bullet-Hell/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 9,
+          "scripts": 33,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 9,
+      "script_count": 33,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-metroidvania-source",
+      "title": "Metroidvania",
+      "repository": "Ishmael366/Metroidvania",
+      "url": "https://github.com/Ishmael366/Metroidvania",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "14c0e4c87e904ef8ddb6a1c8560c0a3f6770d758",
+      "files": 5565,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Metroidvania/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 3,
+          "scripts": 5,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 3,
+      "script_count": 5,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-monster-rpg-source",
+      "title": "Monster RPG",
+      "repository": "Ishmael366/Monster-RPG",
+      "url": "https://github.com/Ishmael366/Monster-RPG",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "0d7daf7d5859cc97e1d9a2066ad6c6645522c164",
+      "files": 3614,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Monster-RPG/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 34,
+          "scripts": 68,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 34,
+      "script_count": 68,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-brick-breaker-source",
+      "title": "Brick Breaker",
+      "repository": "Ishmael366/Brick-Breaker",
+      "url": "https://github.com/Ishmael366/Brick-Breaker",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "3df12dbf2594c506d84e32df3996ac7a22c5c101",
+      "files": 105,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Brick-Breaker/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 1,
+          "scripts": 13,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 13,
+      "possible_pointer_files": [
+        "Assets/Sprites/Bloco.png",
+        "Assets/Sprites/Bola.png",
+        "Assets/Sprites/Raquete.png"
+      ],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-bird-launcher-source",
+      "title": "Bird Launcher",
+      "repository": "Ishmael366/Bird-Launcher",
+      "url": "https://github.com/Ishmael366/Bird-Launcher",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "43e2668abdad8a116a775bb8ca533327dcfa9939",
+      "files": 101,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Bird-Launcher/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 3,
+          "scripts": 5,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 3,
+      "script_count": 5,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-infinite-runner-source",
+      "title": "Infinite Runner",
+      "repository": "Ishmael366/Infinite-Runner",
+      "url": "https://github.com/Ishmael366/Infinite-Runner",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "dd8fc9d6bbcdc0ebdb506f74132396b53d28c8c3",
+      "files": 53,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Infinite-Runner/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 1,
+          "scripts": 6,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 6,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-recovered-jump-and-gems-source",
+      "title": "Jump and Gems",
+      "repository": "Ishmael366/Jump-and-Gems",
+      "url": "https://github.com/Ishmael366/Jump-and-Gems",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "f81c32a84ecb4949812fa81ae3c54cf3234792ec",
+      "files": 1466,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Jump-and-Gems/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 11,
+          "scripts": 31,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 11,
+      "script_count": 31,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-8715694f5b",
+      "title": "Forest Survival Shooter",
+      "repository": "Ishmael366/Forest-Survival-Shooter",
+      "url": "https://github.com/Ishmael366/Forest-Survival-Shooter",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "6d9476f2c3eb6f9d189bc118a6fdc07c98c25f92",
+      "files": 1358,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Forest-Survival-Shooter/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": "complete_project/",
+          "editor_version": "2018.2.6f1",
+          "scenes": 1,
+          "scripts": 17,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 17,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-game-unity-fps-course",
+      "title": "First Person Adventure",
+      "repository": "Ishmael366/First-Person-Adventure",
+      "url": "https://github.com/Ishmael366/First-Person-Adventure",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "7e53d93689dfe77145c63c8a9593a6f1f94abac2",
+      "files": 200,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/First-Person-Adventure/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f3",
+          "scenes": 4,
+          "scripts": 12,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 4,
+      "script_count": 12,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-c59c11a631",
+      "title": "Terrain Worlds",
+      "repository": "Ishmael366/Terrain-Worlds",
+      "url": "https://github.com/Ishmael366/Terrain-Worlds",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "adfda982061352c51eaf8b0cfd257987dc8e03cb",
+      "files": 968,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Terrain-Worlds/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 4,
+          "scripts": 82,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 4,
+      "script_count": 82,
+      "possible_pointer_files": [
+        "Assets/NatureStarterKit2/Standard Assets/Effects/ImageEffects/Textures/color correction ramp.png",
+        "Assets/NatureStarterKit2/Standard Assets/Effects/ImageEffects/Textures/grayscale ramp.png"
+      ],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-a86d436172",
+      "title": "The Silence Forest",
+      "repository": "Ishmael366/The-Silence-Forest",
+      "url": "https://github.com/Ishmael366/The-Silence-Forest",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "85f63ea0f8cd3ea1ded31285108c0506f5084a78",
+      "files": 2377,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/The-Silence-Forest/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 52,
+          "scripts": 111,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 52,
+      "script_count": 111,
+      "possible_pointer_files": [
+        "Assets/2.Scene_GamePlay/Download_Asset/SlenderMan/Example/Environment/Standard Assets/Effects/ImageEffects/Textures/color correction ramp.png",
+        "Assets/2.Scene_GamePlay/Download_Asset/SlenderMan/Example/Environment/Standard Assets/Effects/ImageEffects/Textures/grayscale ramp.png",
+        "Assets/Samples/Cinemachine/2.7.4/Cinemachine Example Scenes/Scenes/CameraMagnets/Proximity.png"
+      ],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-ae52c3ab3d",
+      "title": "Survival Horror",
+      "repository": "Ishmael366/Survival-Horror",
+      "url": "https://github.com/Ishmael366/Survival-Horror",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "97d404c02fff55f01aac120b36e397127517ded9",
+      "files": 3909,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Survival-Horror/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 69,
+          "scripts": 195,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 69,
+      "script_count": 195,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-c82900d87c",
+      "title": "Reflect",
+      "repository": "Ishmael366/Reflect",
+      "url": "https://github.com/Ishmael366/Reflect",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "f6543aea7269508f2c7a490b0e1ed64ff8f3acea",
+      "files": 348,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Reflect/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 4,
+          "scripts": 4,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 4,
+      "script_count": 4,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-c4e2365020",
+      "title": "Boss Fight Arena",
+      "repository": "Ishmael366/Boss-Fight-Arena",
+      "url": "https://github.com/Ishmael366/Boss-Fight-Arena",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "c4cbcb04e070c5796babd07dcc0a23b1ebd3f686",
+      "files": 3621,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Boss-Fight-Arena/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 3,
+          "scripts": 104,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 3,
+      "script_count": 104,
+      "possible_pointer_files": [
+        "Assets/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-empty-dark.png",
+        "Assets/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-empty-light.png",
+        "Assets/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-full-dark.png",
+        "Assets/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-full-light.png",
+        "Packages/io.moralis.web3-unity-sdk/Resources/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-empty-dark.png",
+        "Packages/io.moralis.web3-unity-sdk/Resources/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-empty-light.png",
+        "Packages/io.moralis.web3-unity-sdk/Resources/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-full-dark.png",
+        "Packages/io.moralis.web3-unity-sdk/Resources/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-full-light.png"
+      ],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-game-unity-tower-defense",
+      "title": "Tower Defense",
+      "repository": "Ishmael366/Tower-Defense-Unity",
+      "url": "https://github.com/Ishmael366/Tower-Defense-Unity",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "566d710e49e94a9c7c8d9c11585c6c68eec2a6b9",
+      "files": 314,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Tower-Defense-Unity/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f3",
+          "scenes": 4,
+          "scripts": 26,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 4,
+      "script_count": 26,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-game-unity-chess",
+      "title": "3D Chess",
+      "repository": "Ishmael366/Chess-Unity",
+      "url": "https://github.com/Ishmael366/Chess-Unity",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "c012fad092a8bf61776c5266dcca3d9fc83c8d5d",
+      "files": 249,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Chess-Unity/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f3",
+          "scenes": 3,
+          "scripts": 15,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 3,
+      "script_count": 15,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-14b5e1a584",
+      "title": "Fruit Slicing",
+      "repository": "Ishmael366/Fruit-Slicing",
+      "url": "https://github.com/Ishmael366/Fruit-Slicing",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "063acc3f3b83fe901b4cd6cf5b743aa5e8f87a3d",
+      "files": 49,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Fruit-Slicing/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": "Fruit Ninja Replica/",
+          "editor_version": "5.6.2f1",
+          "scenes": 1,
+          "scripts": 3,
+          "packages_manifest": false,
+          "project_settings": true
+        }
+      ],
+      "scene_count": 1,
+      "script_count": 3,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-ffc63e840f",
+      "title": "Level Worlds",
+      "repository": "Ishmael366/Level-Worlds",
+      "url": "https://github.com/Ishmael366/Level-Worlds",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "a53ff8064709e0ce0927534810692dd376235d2e",
+      "files": 2630,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Level-Worlds/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 7,
+          "scripts": 113,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 7,
+      "script_count": 113,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-771661c9d5",
+      "title": "Survival Arena",
+      "repository": "Ishmael366/Survival-Arena",
+      "url": "https://github.com/Ishmael366/Survival-Arena",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "e3cd5c85a95498737270763c88c25baace70dc67",
+      "files": 753,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Survival-Arena/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f3",
+          "scenes": 1,
+          "scripts": 16,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 16,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-7767c4ee7b",
+      "title": "Endless Runner",
+      "repository": "Ishmael366/Endless-Runner",
+      "url": "https://github.com/Ishmael366/Endless-Runner",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "0e011f44d7c8fc527807b370e6f34d44657d840f",
+      "files": 79,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Endless-Runner/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 1,
+          "scripts": 10,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 10,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-8c5a6ea19e",
+      "title": "Racing Circuit",
+      "repository": "Ishmael366/Racing-Circuit",
+      "url": "https://github.com/Ishmael366/Racing-Circuit",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "1056d6a5fe3805f75c45895e360b5cfed74ef9ae",
+      "files": 876,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Racing-Circuit/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 33,
+          "scripts": 49,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 33,
+      "script_count": 49,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-10dc86fc0c",
+      "title": "Tower Defense",
+      "repository": "Ishmael366/Tower-Defense-Classic",
+      "url": "https://github.com/Ishmael366/Tower-Defense-Classic",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "12efc026dca93932bbd26dcd34c8d227ddc65921",
+      "files": 286,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Tower-Defense-Classic/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": "Tower Defense Unity Project/",
+          "editor_version": "5.5.0f3",
+          "scenes": 4,
+          "scripts": 24,
+          "packages_manifest": false,
+          "project_settings": true
+        }
+      ],
+      "scene_count": 4,
+      "script_count": 24,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-af94441e72",
+      "title": "3D Snake",
+      "repository": "Ishmael366/3D-Snake",
+      "url": "https://github.com/Ishmael366/3D-Snake",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "22209fde8a5761c62f8b73ecad59f4cc283141db",
+      "files": 580,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/3D-Snake/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 1,
+          "scripts": 8,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 8,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-c7d5df0edc",
+      "title": "Beat Em Up Fight Game",
+      "repository": "Ishmael366/Beat-Em-Up-Fight-Game",
+      "url": "https://github.com/Ishmael366/Beat-Em-Up-Fight-Game",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "947066aa3916efa8876569564e0a6df5e5e0e9da",
+      "files": 364,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Beat-Em-Up-Fight-Game/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 1,
+          "scripts": 14,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 14,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-4997abd809",
+      "title": "Adventure Worlds",
+      "repository": "Ishmael366/Adventure-Worlds",
+      "url": "https://github.com/Ishmael366/Adventure-Worlds",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "8543a1a2ad939a0f0dc463d72d3b121d52edacee",
+      "files": 131,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Adventure-Worlds/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 2,
+          "scripts": 10,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 2,
+      "script_count": 10,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-c86e65c87f",
+      "title": "Snowboard Descent",
+      "repository": "Ishmael366/Snowboard-Descent",
+      "url": "https://github.com/Ishmael366/Snowboard-Descent",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "087cb1cde745c8a0d86d0296df2336881a2968a6",
+      "files": 49,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Snowboard-Descent/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2018.3.0f2",
+          "scenes": 1,
+          "scripts": 4,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 4,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-game-unity-cubethon",
+      "title": "Cubethon",
+      "repository": "Ishmael366/Cubethon",
+      "url": "https://github.com/Ishmael366/Cubethon",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "b47a46e356db64e25fd350540c9cb5a7e10acad4",
+      "files": 115,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Cubethon/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f3",
+          "scenes": 6,
+          "scripts": 10,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 6,
+      "script_count": 10,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-34370a513e",
+      "title": "Terrain Explorer",
+      "repository": "Ishmael366/Terrain-Explorer",
+      "url": "https://github.com/Ishmael366/Terrain-Explorer",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "6c4da3728caad0539063994084ae80fc885a3705",
+      "files": 4136,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Terrain-Explorer/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 52,
+          "scripts": 500,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 52,
+      "script_count": 500,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-749d37513d",
+      "title": "Dark Fantasy Combat",
+      "repository": "Ishmael366/Dark-Fantasy-Combat",
+      "url": "https://github.com/Ishmael366/Dark-Fantasy-Combat",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "07acfbb50acd9dd8e677a06bd92186432c1e577f",
+      "files": 684,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Dark-Fantasy-Combat/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 2,
+          "scripts": 73,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 2,
+      "script_count": 73,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-ae15704ccd",
+      "title": "Jho\u2019s Vengeance",
+      "repository": "Ishmael366/Jhos-Vengeance",
+      "url": "https://github.com/Ishmael366/Jhos-Vengeance",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "fc77a9554571ba201d9556386e74ab4d361d930d",
+      "files": 3010,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Jhos-Vengeance/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 21,
+          "scripts": 124,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 21,
+      "script_count": 124,
+      "possible_pointer_files": [
+        "Assets/BuildReport/GUI/BRTSkin/AltDark.png",
+        "Assets/BuildReport/GUI/BRTSkin/Border1.png",
+        "Assets/BuildReport/GUI/BRTSkin/IconHovered.png",
+        "Assets/BuildReport/GUI/BRTSkin/IconHoveredDark.png",
+        "Assets/BuildReport/GUI/BRTSkin/IndentStyle2.png",
+        "Assets/BuildReport/GUI/BRTSkin/SelectedDark.png",
+        "Assets/BuildReport/GUI/NativeSkin/Light/TextField-Search-Text.png"
+      ],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-1714075b5b",
+      "title": "First-Person Movement",
+      "repository": "Ishmael366/First-Person-Movement",
+      "url": "https://github.com/Ishmael366/First-Person-Movement",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "dcc5691072eca0e32affe2d449d61a314e6c3cd4",
+      "files": 242,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/First-Person-Movement/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 2,
+          "scripts": 16,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 2,
+      "script_count": 16,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-aa565e6e5c",
+      "title": "Web3 Item Shop",
+      "repository": "Ishmael366/Web3-Item-Shop",
+      "url": "https://github.com/Ishmael366/Web3-Item-Shop",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "0e1702e32691a3abf19500a28d03ef665ee1dfdb",
+      "files": 3461,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Web3-Item-Shop/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 2,
+          "scripts": 92,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 2,
+      "script_count": 92,
+      "possible_pointer_files": [
+        "Packages/io.moralis.web3-unity-sdk/Resources/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-empty-dark.png",
+        "Packages/io.moralis.web3-unity-sdk/Resources/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-empty-light.png",
+        "Packages/io.moralis.web3-unity-sdk/Resources/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-full-dark.png",
+        "Packages/io.moralis.web3-unity-sdk/Resources/WebGLTemplates/MoralisWebGL/TemplateData/progress-bar-full-light.png"
+      ],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-471f7653ed",
+      "title": "3D Chess",
+      "repository": "Ishmael366/Chess-3D",
+      "url": "https://github.com/Ishmael366/Chess-3D",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "2241c7d34c948f9caae303c7f463c00bd15561cd",
+      "files": 2219,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Chess-3D/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 4,
+          "scripts": 48,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 4,
+      "script_count": 48,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-9602e0d55d",
+      "title": "Adventure Island",
+      "repository": "Ishmael366/Adventure-Island",
+      "url": "https://github.com/Ishmael366/Adventure-Island",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "8c89849f35051d27de84c405e5ba6ba49cd83829",
+      "files": 1567,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Adventure-Island/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": "MyFirstGame/",
+          "editor_version": "2017.1.0f3",
+          "scenes": 2,
+          "scripts": 54,
+          "packages_manifest": false,
+          "project_settings": true
+        },
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 0,
+          "scripts": 69,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 2,
+      "script_count": 123,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-68e4acc31f",
+      "title": "Retro Fortress",
+      "repository": "Ishmael366/Retro-Fortress",
+      "url": "https://github.com/Ishmael366/Retro-Fortress",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "eea8133f96192fb05155d089f255798f7c704ef5",
+      "files": 3201,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Retro-Fortress/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 25,
+          "scripts": 150,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 25,
+      "script_count": 150,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-5b3952b1e2",
+      "title": "Multiplayer Arena",
+      "repository": "Ishmael366/Multiplayer-Arena",
+      "url": "https://github.com/Ishmael366/Multiplayer-Arena",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "baf712437a168a6f3d785ab168e63d1832b88cc9",
+      "files": 1581,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Multiplayer-Arena/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": "MultiplayerFPS/",
+          "editor_version": "5.4.1f1",
+          "scenes": 7,
+          "scripts": 121,
+          "packages_manifest": false,
+          "project_settings": true
+        },
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 0,
+          "scripts": 125,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 7,
+      "script_count": 246,
+      "possible_pointer_files": [
+        "MultiplayerFPS/Assets/Standard Assets/Effects/ImageEffects/Textures/color correction ramp.png",
+        "MultiplayerFPS/Assets/Standard Assets/Effects/ImageEffects/Textures/grayscale ramp.png"
+      ],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-75a2bca31a",
+      "title": "Cube Runner",
+      "repository": "Ishmael366/Cube-Runner",
+      "url": "https://github.com/Ishmael366/Cube-Runner",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "ff86d1504b0d5d9dc5c2820bb6136bba59537cb0",
+      "files": 394,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Cube-Runner/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 30,
+          "scripts": 43,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 30,
+      "script_count": 43,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-88d7a3a035",
+      "title": "Driving Circuit",
+      "repository": "Ishmael366/Driving-Circuit",
+      "url": "https://github.com/Ishmael366/Driving-Circuit",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "c8b451002b19e0c462295e311640462ddd255a2c",
+      "files": 2549,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Driving-Circuit/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 52,
+          "scripts": 159,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 52,
+      "script_count": 159,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-b6958b80c5",
+      "title": "3D Adventure",
+      "repository": "Ishmael366/3D-Adventure",
+      "url": "https://github.com/Ishmael366/3D-Adventure",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "b7734ffcdc7cd8ce7d18ae30795564d9b1035a0a",
+      "files": 60,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/3D-Adventure/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 1,
+          "scripts": 7,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 7,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-unity-3d-49f605d033",
+      "title": "Level Editor",
+      "repository": "Ishmael366/Level-Editor",
+      "url": "https://github.com/Ishmael366/Level-Editor",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "d6f01267995812647020023a0b6c62030e1eca1c",
+      "files": 435,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Level-Editor/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f1",
+          "scenes": 2,
+          "scripts": 79,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 2,
+      "script_count": 79,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-game-unity-ecosystem",
+      "title": "Living Ecosystem",
+      "repository": "Ishmael366/Living-Ecosystem",
+      "url": "https://github.com/Ishmael366/Living-Ecosystem",
+      "engine": "Unity",
+      "issues": [],
+      "editor_build_tested": false,
+      "commit": "7f06c9409135a1dd26bcbda28772c42b4c8b8f19",
+      "files": 185,
+      "tree_truncated": false,
+      "setup_instructions": true,
+      "download_url": "https://github.com/Ishmael366/Living-Ecosystem/archive/HEAD.zip",
+      "asset_paths": [],
+      "project_roots": [
+        {
+          "root": ".",
+          "editor_version": "2022.3.62f3",
+          "scenes": 1,
+          "scripts": 23,
+          "packages_manifest": true,
+          "project_settings": true
+        }
+      ],
+      "local_packages": [],
+      "scene_count": 1,
+      "script_count": 23,
+      "possible_pointer_files": [],
+      "status": "project_structure_present"
+    },
+    {
+      "id": "project-game-unity-cube-fall",
+      "title": "Cube Fall",
+      "repository": "Ishmael366/Cube-Fall",
+      "url": "https://github.com/Ishmael366/Cube-Fall",
+      "engine": "Unity",
+      "issues": [
+        "gh: Not Found (HTTP 404)"
+      ],
+      "editor_build_tested": false,
+      "status": "unavailable"
+    },
+    {
+      "id": "project-game-unity-breakout-original",
+      "title": "Breakout",
+      "repository": "Ishmael366/Breakout-Unity",
+      "url": "https://github.com/Ishmael366/Breakout-Unity",
+      "engine": "Unity",
+      "issues": [
+        "gh: Not Found (HTTP 404)"
+      ],
+      "editor_build_tested": false,
+      "status": "unavailable"
+    },
+    {
+      "id": "project-game-unity-flappy-bird",
+      "title": "Flappy Bird",
+      "repository": "Ishmael366/Flappy-Bird-Unity",
+      "url": "https://github.com/Ishmael366/Flappy-Bird-Unity",
+      "engine": "Unity",
+      "issues": [
+        "gh: Not Found (HTTP 404)"
+      ],
+      "editor_build_tested": false,
+      "status": "unavailable"
+    },
+    {
+      "id": "project-game-unity-doodle-jump",
+      "title": "Doodle Jump",
+      "repository": "Ishmael366/Doodle-Jump-Unity",
+      "url": "https://github.com/Ishmael366/Doodle-Jump-Unity",
+      "engine": "Unity",
+      "issues": [
+        "gh: Not Found (HTTP 404)"
+      ],
+      "editor_build_tested": false,
+      "status": "unavailable"
+    },
+    {
+      "id": "project-game-unity-fruit-slice",
+      "title": "Fruit Ninja",
+      "repository": "Ishmael366/Fruit-Ninja",
+      "url": "https://github.com/Ishmael366/Fruit-Ninja",
+      "engine": "Unity",
+      "issues": [
+        "gh: Not Found (HTTP 404)"
+      ],
+      "editor_build_tested": false,
+      "status": "unavailable"
+    },
+    {
+      "id": "project-game-unity-terrible-tweeters",
+      "title": "Terrible Tweeters",
+      "repository": "Ishmael366/Terrible-Tweeters",
+      "url": "https://github.com/Ishmael366/Terrible-Tweeters",
+      "engine": "Unity",
+      "issues": [
+        "gh: Not Found (HTTP 404)"
+      ],
+      "editor_build_tested": false,
+      "status": "unavailable"
+    },
+    {
+      "id": "project-game-unity-rider",
+      "title": "Neon Rider",
+      "repository": "Ishmael366/Neon-Rider",
+      "url": "https://github.com/Ishmael366/Neon-Rider",
+      "engine": "Unity",
+      "issues": [
+        "gh: Not Found (HTTP 404)"
+      ],
+      "editor_build_tested": false,
+      "status": "unavailable"
+    }
+  ]
+}
