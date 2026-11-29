@@ -1,135 +1,35 @@
 {
-  "project-unity-3d-c82900d87c": {
+  "project-unity-3d-c86e65c87f": {
     "status": "captured",
-    "src": "assets/project-presentations/project-unity-3d-c82900d87c-cloud-game.mp4",
-    "width": 960,
-    "height": 600,
-    "seconds": 20.2,
-    "variation": 7.675,
-    "kind": "Actual published project recording",
-    "audio": false,
-    "source": "https://ishmael366.github.io/DanPortfolio.github.io/unity-demos/unity-3d-c82900d87c/index.html"
-  },
-  "project-unity-3d-c4e2365020": {
-    "status": "captured",
-    "src": "assets/project-presentations/project-unity-3d-c4e2365020-cloud-game.mp4",
-    "width": 960,
-    "height": 600,
-    "seconds": 18.2,
+    "src": "assets/project-presentations/project-unity-3d-c86e65c87f-cloud-game.mp4",
+    "width": 1230,
+    "height": 690,
+    "seconds": 15.2,
     "variation": 0.0,
     "kind": "Actual published project recording",
     "audio": false,
-    "source": "https://ishmael366.github.io/DanPortfolio.github.io/unity-demos/unity-3d-c4e2365020/index.html"
-  },
-  "project-unity-3d-771661c9d5": {
-    "status": "failed",
-    "reason": "Page.wait_for_function: Timeout 100000ms exceeded."
-  },
-  "project-unity-3d-c86e65c87f": {
-    "status": "failed",
-    "reason": "Page.wait_for_function: Timeout 100000ms exceeded."
-  },
-  "project-unity-3d-68e4acc31f": {
-    "status": "captured",
-    "src": "assets/project-presentations/project-unity-3d-68e4acc31f-cloud-game.mp4",
-    "width": 960,
-    "height": 600,
-    "seconds": 64.0,
-    "variation": 16.862,
-    "kind": "Actual published project recording",
-    "audio": false,
-    "source": "https://ishmael366.github.io/DanPortfolio.github.io/unity-demos/unity-3d-68e4acc31f/index.html"
-  },
-  "project-game-space-invaders-deluxe": {
-    "status": "captured",
-    "src": "assets/project-presentations/project-game-space-invaders-deluxe-cloud-game.mp4",
-    "width": 1024,
-    "height": 576,
-    "seconds": 11.6,
-    "variation": 21.37,
-    "kind": "Actual published project recording",
-    "audio": false,
-    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-space-invaders-deluxe.html"
-  },
-  "project-unity-3d-88d7a3a035": {
-    "status": "failed",
-    "reason": "Page.wait_for_function: Timeout 100000ms exceeded."
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/unity-snowboard-descent.html"
   },
   "project-game-python-minesweeper": {
     "status": "captured",
     "src": "assets/project-presentations/project-game-python-minesweeper-cloud-game.mp4",
     "width": 1000,
     "height": 994,
-    "seconds": 7.2,
-    "variation": 0.0,
+    "seconds": 19.2,
+    "variation": 2.373,
     "kind": "Actual published project recording",
     "audio": false,
     "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-python-minesweeper.html"
   },
-  "project-project-javascript-calculator": {
+  "project-unity-3d-68e4acc31f": {
     "status": "captured",
-    "src": "assets/project-presentations/project-project-javascript-calculator-cloud-game.mp4",
-    "width": 470,
-    "height": 628,
-    "seconds": 7.7,
-    "variation": 1.141,
+    "src": "assets/project-presentations/project-unity-3d-68e4acc31f-cloud-game.mp4",
+    "width": 960,
+    "height": 600,
+    "seconds": 106.8,
+    "variation": 35.115,
     "kind": "Actual published project recording",
     "audio": false,
-    "source": "https://ishmael366.github.io/DanPortfolio.github.io/project-javascript-calculator-demo.html"
-  },
-  "project-project-cpp-course-lab": {
-    "status": "captured",
-    "src": "assets/project-presentations/project-project-cpp-course-lab-cloud-game.mp4",
-    "width": 1400,
-    "height": 826,
-    "seconds": 7.9,
-    "variation": 2.256,
-    "kind": "Actual published project recording",
-    "audio": false,
-    "source": "https://ishmael366.github.io/DanPortfolio.github.io/project-cpp-course-lab-demo.html"
-  },
-  "project-game-battleships": {
-    "status": "captured",
-    "src": "assets/project-presentations/project-game-battleships-cloud-game.mp4",
-    "width": 1920,
-    "height": 900,
-    "seconds": 10.9,
-    "variation": 0.64,
-    "kind": "Actual published project recording",
-    "audio": false,
-    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-battleships.html"
-  },
-  "project-game-kubowania--connect-four": {
-    "status": "captured",
-    "src": "assets/project-presentations/project-game-kubowania--connect-four-cloud-game.mp4",
-    "width": 142,
-    "height": 122,
-    "seconds": 9.1,
-    "variation": 18.543,
-    "kind": "Actual published project recording",
-    "audio": false,
-    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-connect-four.html"
-  },
-  "project-game-kubowania--tetris-basic": {
-    "status": "captured",
-    "src": "assets/project-presentations/project-game-kubowania--tetris-basic-cloud-game.mp4",
-    "width": 200,
-    "height": 400,
-    "seconds": 11.3,
-    "variation": 10.202,
-    "kind": "Actual published project recording",
-    "audio": false,
-    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-tetris-basic.html"
-  },
-  "project-game-kubowania--zelda-js": {
-    "status": "captured",
-    "src": "assets/project-presentations/project-game-kubowania--zelda-js-cloud-game.mp4",
-    "width": 480,
-    "height": 432,
-    "seconds": 11.5,
-    "variation": 4.96,
-    "kind": "Actual published project recording",
-    "audio": false,
-    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-zelda-js.html"
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/unity-demos/unity-3d-68e4acc31f/index.html"
   }
 }
