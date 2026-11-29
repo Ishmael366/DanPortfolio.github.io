@@ -3394,7 +3394,10 @@
         "gh: Not Found (HTTP 404)"
       ],
       "editor_build_tested": false,
-      "status": "unavailable"
+      "status": "unavailable",
+      "source_archive_verified": true,
+      "source_archive_url": "https://raw.githubusercontent.com/Ishmael366/DanPortfolio.github.io/main/unity-cube-fall-original-source.zip",
+      "upload_deferred_at_user_request": true
     },
     {
       "id": "project-game-unity-breakout-original",
@@ -3406,7 +3409,10 @@
         "gh: Not Found (HTTP 404)"
       ],
       "editor_build_tested": false,
-      "status": "unavailable"
+      "status": "unavailable",
+      "source_archive_verified": true,
+      "source_archive_url": "https://raw.githubusercontent.com/Ishmael366/DanPortfolio.github.io/main/unity-breakout-original-source.zip",
+      "upload_deferred_at_user_request": true
     },
     {
       "id": "project-game-unity-flappy-bird",
@@ -3418,7 +3424,10 @@
         "gh: Not Found (HTTP 404)"
       ],
       "editor_build_tested": false,
-      "status": "unavailable"
+      "status": "unavailable",
+      "source_archive_verified": true,
+      "source_archive_url": "https://raw.githubusercontent.com/Ishmael366/DanPortfolio.github.io/main/unity-flappy-original-source.zip",
+      "upload_deferred_at_user_request": true
     },
     {
       "id": "project-game-unity-doodle-jump",
@@ -3430,7 +3439,10 @@
         "gh: Not Found (HTTP 404)"
       ],
       "editor_build_tested": false,
-      "status": "unavailable"
+      "status": "unavailable",
+      "source_archive_verified": true,
+      "source_archive_url": "https://raw.githubusercontent.com/Ishmael366/DanPortfolio.github.io/main/unity-doodle-original-source.zip",
+      "upload_deferred_at_user_request": true
     },
     {
       "id": "project-game-unity-fruit-slice",
@@ -3442,7 +3454,10 @@
         "gh: Not Found (HTTP 404)"
       ],
       "editor_build_tested": false,
-      "status": "unavailable"
+      "status": "unavailable",
+      "source_archive_verified": true,
+      "source_archive_url": "https://raw.githubusercontent.com/Ishmael366/DanPortfolio.github.io/main/unity-fruit-original-source.zip",
+      "upload_deferred_at_user_request": true
     },
     {
       "id": "project-game-unity-terrible-tweeters",
@@ -3454,7 +3469,10 @@
         "gh: Not Found (HTTP 404)"
       ],
       "editor_build_tested": false,
-      "status": "unavailable"
+      "status": "unavailable",
+      "source_archive_verified": true,
+      "source_archive_url": "https://raw.githubusercontent.com/Ishmael366/DanPortfolio.github.io/main/unity-terrible-tweeters-source.zip",
+      "upload_deferred_at_user_request": true
     },
     {
       "id": "project-game-unity-rider",
@@ -3466,7 +3484,10 @@
         "gh: Not Found (HTTP 404)"
       ],
       "editor_build_tested": false,
-      "status": "unavailable"
+      "status": "unavailable",
+      "source_archive_verified": true,
+      "source_archive_url": "https://github.com/Ishmael366/Unreal-FPS-Game/releases/download/unity-3d-source-batch/Unity-rider-original-Source.zip",
+      "upload_deferred_at_user_request": true
     }
   ]
 }
