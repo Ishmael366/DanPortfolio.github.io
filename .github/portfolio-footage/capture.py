@@ -25,7 +25,7 @@ async def click_start(page,box,title):
     if 'Tower Defense' in title:await page.mouse.click(box['x']+box['width']*.22,box['y']+box['height']*.46,delay=200)
     break
 async def interact(page,t,i,box):
- k=t['id'];title=t['title']
+ await page.bring_to_front();k=t['id'];title=t['title']
  if 'calculator' in k:
   labels=['7','+','3','=','AC','8','×','2','='];label=labels[i%len(labels)];loc=page.get_by_role('button',name=label,exact=True)
   if await loc.count():await loc.first.click(timeout=1000)
@@ -51,7 +51,8 @@ async def interact(page,t,i,box):
   if 'space-invaders' in k:
    await page.keyboard.press('Space');key='a' if i%2 else 'd'
   if t['id']=='project-unity-3d-c86e65c87f':
-   await page.mouse.down();await asyncio.sleep(.3);await page.mouse.up()
+   if i==0:await page.keyboard.press('Space')
+   await page.keyboard.press('ArrowLeft' if i%2 else 'ArrowRight');await page.mouse.down();await asyncio.sleep(.3);await page.mouse.up()
   else:await page.keyboard.down(key);await asyncio.sleep(.35);await page.keyboard.up(key)
   if t.get('native') and i%3==0:await page.mouse.down();await asyncio.sleep(.15);await page.mouse.up()
 async def capture(browser,t):
@@ -89,7 +90,7 @@ async def capture(browser,t):
    except Exception:pass
 async def main():
  async with async_playwright() as p:
-  browser=await p.chromium.launch(headless=True,args=['--mute-audio','--enable-webgl','--use-angle=swiftshader','--enable-unsafe-swiftshader']);sem=asyncio.Semaphore(2)
+  browser=await p.chromium.launch(headless=True,args=['--mute-audio','--enable-webgl','--use-angle=swiftshader','--enable-unsafe-swiftshader']);sem=asyncio.Semaphore(1)
   async def limited(t):
    async with sem:await capture(browser,t)
   await asyncio.gather(*(limited(t) for t in TASKS));await browser.close()

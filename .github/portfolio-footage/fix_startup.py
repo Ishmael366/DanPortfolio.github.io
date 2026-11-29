@@ -3,12 +3,13 @@ import json,re,gzip,zlib,struct,urllib.request,urllib.parse,threading,functools,
 import UnityPy
 from UnityPy.streams import EndianBinaryReader
 root=Path.cwd();directory=root/'.github/portfolio-footage/previews';directory.mkdir(exist_ok=True);metadata={}
-projects=[('project-unity-3d-c4e2365020','Boss Fight Arena','unity-demos/unity-3d-c4e2365020/index.html','Assets/_Project/Scenes/Game.unity'),('project-unity-3d-c82900d87c','Reflect','unity-demos/unity-3d-c82900d87c/index.html','Assets/01.Scenes/MainScene.unity')]
+projects=[('project-unity-3d-c4e2365020','Boss Fight Arena','unity-demos/unity-3d-c4e2365020/index.html','Assets/_Project/Scenes/Game.unity'),('project-unity-3d-c82900d87c','Reflect','unity-demos/unity-3d-c82900d87c/index.html','Assets/01.Scenes/MainScene.unity'),('project-unity-3d-ffc63e840f','Level Worlds','unity-demos/unity-3d-ffc63e840f/index.html','Assets/Scenes/SampleScene.unity'),('project-unity-3d-8c5a6ea19e','Racing Circuit','unity-demos/unity-3d-8c5a6ea19e/index.html','Assets/Scenes/SampleScene.unity')]
+PARTS={'project-unity-3d-ffc63e840f':9,'project-unity-3d-8c5a6ea19e':2}
 for ident,title,path,scene_path in projects:
  try:
   url='https://ishmael366.github.io/DanPortfolio.github.io/'+path;html=urllib.request.urlopen(url,timeout=60).read().decode();match=re.search(r'dataUrl\s*:\s*[\"\']([^\"\']+)',html)
   if not match:raise RuntimeError('No compiled build data URL')
-  original_url=urllib.parse.urljoin(url,match[1]);original=urllib.request.urlopen(original_url,timeout=180).read();raw=gzip.decompress(original) if original[:2]==b'\x1f\x8b' else original;env=UnityPy.load(raw);web=next(iter(env.files.values()));bundle=web.files['data.unity3d'];settings_obj=next(obj for obj in env.objects if obj.type.name=='BuildSettings');settings=settings_obj.read_typetree();scenes=settings['scenes'];target=next((i for i,s in enumerate(scenes) if s==scene_path),None)
+  original_url=urllib.parse.urljoin(url,match[1]);original=(b''.join(urllib.request.urlopen(original_url+'.part'+str(i),timeout=180).read() for i in range(PARTS[ident])) if ident in PARTS else urllib.request.urlopen(original_url,timeout=180).read());raw=gzip.decompress(original) if original[:2]==b'\x1f\x8b' else original;env=UnityPy.load(raw);web=next(iter(env.files.values()));bundle=web.files['data.unity3d'];settings_obj=next(obj for obj in env.objects if obj.type.name=='BuildSettings');settings=settings_obj.read_typetree();scenes=settings['scenes'];target=next((i for i,s in enumerate(scenes) if s==scene_path),None)
   if target is None:raise RuntimeError('The actual project scene is absent from the compiled build')
   old=scenes[0];scenes[0],scenes[target]=scenes[target],scenes[0];settings_obj.save_typetree(settings);changed_files={settings_obj.assets_file}
   if ident=='project-unity-3d-c82900d87c':
@@ -31,6 +32,7 @@ for ident,title,path,scene_path in projects:
    compressor=zlib.compressobj(6,zlib.DEFLATED,-15);rebuilt=original[:end]+compressor.compress(rebuilt)+compressor.flush()+struct.pack('<II',zlib.crc32(rebuilt)&0xffffffff,len(rebuilt)&0xffffffff)
   filename=ident+'-startup.data.unityweb';(directory/filename).write_bytes(rebuilt);local='/'+str(directory.relative_to(root))+'/'+filename
   html=html.replace(match[1],local)
+  html=re.sub(r'var buildUrl\s*=\s*[\"\']Build[\"\'];','var buildUrl = '+json.dumps(urllib.parse.urljoin(url,'Build'))+';',html)
   # Preserve the original compiled loader/framework/code; only select the actual scene first.
   html=re.sub(r'((?:src|href)=\")([^\"]+)(\")',lambda m:m[1]+(urllib.parse.urljoin(url,m[2]) if not m[2].startswith(('http:','https:','data:','#')) else m[2])+m[3],html)
   (directory/(ident+'.html')).write_text(html);metadata[ident]={'startup_scene':scenes[0],'previous_scene':old,'source':url,'code_recompiled':False,'data_file':filename,'bytes':len(rebuilt),'preview_url':'http://127.0.0.1:8765/'+str(directory.relative_to(root))+'/'+ident+'.html'};print('SCENE FIX',ident,scenes[0],flush=True)
