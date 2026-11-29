@@ -1,0 +1,25 @@
+name: Audit pending editor source archives
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: .github/editor-source-audit
+      - name: Inspect source archives without running project code
+        run: python3 .github/editor-source-audit/audit.py
+      - name: Publish archive inventory
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add --sparse assets/project-presentations/pending-editor-source-audit.json
+          git commit -m "Verify remaining Unity archive project structures"
+          git pull --rebase origin main
+          git push origin HEAD
