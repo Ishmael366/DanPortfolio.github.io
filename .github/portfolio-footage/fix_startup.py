@@ -3,16 +3,24 @@ import json,re,gzip,zlib,struct,urllib.request,urllib.parse,threading,functools,
 import UnityPy
 from UnityPy.streams import EndianBinaryReader
 root=Path.cwd();directory=root/'.github/portfolio-footage/previews';directory.mkdir(exist_ok=True);metadata={}
-projects=[('project-unity-3d-ffc63e840f','Level Worlds','unity-demos/unity-3d-ffc63e840f/index.html'),('project-unity-3d-8c5a6ea19e','Racing Circuit','unity-demos/unity-3d-8c5a6ea19e/index.html')]
-for ident,title,path in projects:
+projects=[('project-unity-3d-c4e2365020','Boss Fight Arena','unity-demos/unity-3d-c4e2365020/index.html','Assets/_Project/Scenes/Game.unity'),('project-unity-3d-c82900d87c','Reflect','unity-demos/unity-3d-c82900d87c/index.html','Assets/01.Scenes/MainScene.unity')]
+for ident,title,path,scene_path in projects:
  try:
   url='https://ishmael366.github.io/DanPortfolio.github.io/'+path;html=urllib.request.urlopen(url,timeout=60).read().decode();match=re.search(r'dataUrl\s*:\s*[\"\']([^\"\']+)',html)
   if not match:raise RuntimeError('No compiled build data URL')
-  original_url=urllib.parse.urljoin(url,match[1]);original=urllib.request.urlopen(original_url,timeout=180).read();raw=gzip.decompress(original) if original[:2]==b'\x1f\x8b' else original;env=UnityPy.load(raw);web=next(iter(env.files.values()));bundle=web.files['data.unity3d'];settings_obj=next(obj for obj in env.objects if obj.type.name=='BuildSettings');settings=settings_obj.read_typetree();scenes=settings['scenes'];target=next((i for i,s in enumerate(scenes) if s=='Assets/Scenes/SampleScene.unity'),None)
+  original_url=urllib.parse.urljoin(url,match[1]);original=urllib.request.urlopen(original_url,timeout=180).read();raw=gzip.decompress(original) if original[:2]==b'\x1f\x8b' else original;env=UnityPy.load(raw);web=next(iter(env.files.values()));bundle=web.files['data.unity3d'];settings_obj=next(obj for obj in env.objects if obj.type.name=='BuildSettings');settings=settings_obj.read_typetree();scenes=settings['scenes'];target=next((i for i,s in enumerate(scenes) if s==scene_path),None)
   if target is None:raise RuntimeError('The actual project scene is absent from the compiled build')
-  old=scenes[0];scenes[0],scenes[target]=scenes[target],scenes[0];settings_obj.save_typetree(settings);changed=settings_obj.assets_file
+  old=scenes[0];scenes[0],scenes[target]=scenes[target],scenes[0];settings_obj.save_typetree(settings);changed_files={settings_obj.assets_file}
+  if ident=='project-unity-3d-c82900d87c':
+   for obj in env.objects:
+    if obj.type.name!='MeshRenderer':continue
+    try:
+     material=obj.read();owner=material.m_GameObject.deref_parse_as_object()
+     if owner.m_Name=='Player':
+      data=obj.read_typetree();data['m_Enabled']=False;obj.save_typetree(data);changed_files.add(obj.assets_file)
+    except Exception:pass
   for name,file in list(bundle.files.items()):
-   data=file.save() if file is changed else (file.bytes if isinstance(file,EndianBinaryReader) else file.reader.bytes);reader=EndianBinaryReader(data);reader.flags=file.flags;bundle.files[name]=reader
+   data=file.save() if file in changed_files else (file.bytes if isinstance(file,EndianBinaryReader) else file.reader.bytes);reader=EndianBinaryReader(data);reader.flags=file.flags;bundle.files[name]=reader
   bundle.files['level0'],bundle.files['level'+str(target)]=bundle.files['level'+str(target)],bundle.files['level0'];web.files['data.unity3d']=EndianBinaryReader(bundle.save(packer='original'));rebuilt=web.save()
   if original[:2]==b'\x1f\x8b':
    flags=original[3];end=10
@@ -29,5 +37,5 @@ for ident,title,path in projects:
  except Exception as exc:metadata[ident]={'error':str(exc)[:240]};print('SCENE FIX FAILED',ident,str(exc)[:160],flush=True)
 (root/'.github/portfolio-footage/startup-results.json').write_text(json.dumps(metadata,indent=2));tasks=json.loads((root/'.github/portfolio-footage/tasks.json').read_text())
 for ident,data in metadata.items():
- if data.get('preview_url'):tasks.append({'id':ident,'title':next(t for k,t,_ in projects if k==ident),'url':data['preview_url'],'native':True})
+ if data.get('preview_url'):tasks.append({'id':ident,'title':next(t for k,t,_,_ in projects if k==ident),'url':data['preview_url'],'native':True})
 (root/'.github/portfolio-footage/tasks.json').write_text(json.dumps(tasks,indent=2))

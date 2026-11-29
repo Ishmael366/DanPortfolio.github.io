@@ -93,7 +93,7 @@ async def main():
   async def limited(t):
    async with sem:await capture(browser,t)
   await asyncio.gather(*(limited(t) for t in TASKS));await browser.close()
-asyncio.run(main());(OUT/'cloud-capture-results.json').write_text(json.dumps(results,indent=2));sheet=Image.new('RGB',(1000,150*((len(reviews)+3)//4)),'#111711');draw=ImageDraw.Draw(sheet)
+asyncio.run(main());(OUT/'cloud-capture-results.json').write_text(json.dumps(results,indent=2));sheet=Image.new('RGB',(1000,150*max(1,(len(reviews)+3)//4)),'#111711');draw=ImageDraw.Draw(sheet)
 for i,(title,im) in enumerate(reviews):
  im=im.resize((240,135));x=i%4*250;y=i//4*150;sheet.paste(im,(x,y));draw.text((x+3,y+135),title[:34],fill='white')
 sheet.save(OUT/'cloud-capture-review.jpg',quality=91)
