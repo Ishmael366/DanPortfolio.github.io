@@ -19,18 +19,23 @@ jobs:
             .github/portfolio-footage
       - name: Prepare cloud capture tools
         run: |
-          python3 -m pip install playwright Pillow
+          python3 -m pip install playwright Pillow UnityPy
           python3 -m playwright install --with-deps chromium
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg tesseract-ocr
+      - name: Select the actual project startup scenes
+        run: |
+          python3 .github/portfolio-footage/fix_startup.py
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/footage-server.log 2>&1 &
       - name: Record actual published games
         run: python3 .github/portfolio-footage/capture.py
       - name: Publish footage and review sheet
         run: |
-          git sparse-checkout disable
+          cp .github/portfolio-footage/startup-results.json assets/project-presentations/startup-scene-results.json
+          git restore .github/portfolio-footage/tasks.json
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add assets/project-presentations/*-cloud-game.mp4 assets/project-presentations/cloud-capture-results.json assets/project-presentations/cloud-capture-review.jpg
+          git add --sparse assets/project-presentations/*-cloud-game.mp4 assets/project-presentations/cloud-capture-results.json assets/project-presentations/cloud-capture-review.jpg assets/project-presentations/startup-scene-results.json
           git commit -m "Record actual project gameplay for portfolio feature videos"
           for attempt in 1 2 3 4; do
             git pull --rebase origin main && git push origin HEAD && exit 0

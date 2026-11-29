@@ -36,7 +36,7 @@ async def interact(page,t,i,box):
   loc=page.locator('.grid-computer > div').nth((i*13)%100)
   if await loc.count():await loc.click(timeout=1000)
  elif 'minesweeper' in k:
-  cells=page.locator('.cell,.square,.grid button,#grid button,[data-row][data-col]')
+  cells=page.locator('.tk-button,.cell,.square,.grid button,#grid button,[data-row][data-col]')
   if await cells.count():await cells.nth(min(i*3,await cells.count()-1)).click(timeout=1000)
  elif 'cpp-course' in k:
   selects=page.locator('select')
@@ -50,13 +50,18 @@ async def interact(page,t,i,box):
   key=['ArrowRight','ArrowUp','ArrowLeft','ArrowDown'][i%4] if not t.get('native') else ['w','d','Space','a'][i%4]
   if 'space-invaders' in k:
    await page.keyboard.press('Space');key='a' if i%2 else 'd'
-  await page.keyboard.down(key);await asyncio.sleep(.35);await page.keyboard.up(key)
-  if t.get('native') and i%3==0:await page.mouse.click(box['x']+box['width']*.55,box['y']+box['height']*.5,delay=150)
+  if t['id']=='project-unity-3d-c86e65c87f':
+   await page.mouse.down();await asyncio.sleep(.3);await page.mouse.up()
+  else:await page.keyboard.down(key);await asyncio.sleep(.35);await page.keyboard.up(key)
+  if t.get('native') and i%3==0:await page.mouse.down();await asyncio.sleep(.15);await page.mouse.up()
 async def capture(browser,t):
  ident=t['id'];folder=WORK/ident;folder.mkdir();ctx=None
  try:
   ctx=await browser.new_context(viewport={'width':1920,'height':1080},record_video_dir=str(folder),record_video_size={'width':1920,'height':1080},accept_downloads=False);page=await ctx.new_page();t0=time.monotonic();await page.goto(t['url'],wait_until='domcontentloaded',timeout=90000);await page.add_style_tag(content='aside,body>footer{visibility:hidden!important}')
   await asyncio.sleep(3)
+  if t['id']=='project-unity-3d-c86e65c87f':
+   await page.get_by_role('button',name='Play demo',exact=True).click()
+  if 'minesweeper' in t['id']:await page.locator('.tk-button').first.wait_for(timeout=60000)
   if t.get('native'):
    await page.wait_for_function('''()=>{const c=[...document.querySelectorAll('canvas')].find(c=>c.width>200&&c.getBoundingClientRect().width>100);if(!c)return false;return ![...document.querySelectorAll('#unity-loading-bar,#loading-bar,.loading-bar,#loading,.loading')].some(e=>getComputedStyle(e).display!=='none'&&getComputedStyle(e).visibility!=='hidden'&&e.getBoundingClientRect().height>10)}''',timeout=100000);await asyncio.sleep(15)
   target=await page.evaluate('''()=>{const candidates=[...document.querySelectorAll('canvas,#grid,.grid,#game,.game-container,.game-board,.board,#root,main,.battleship-grid')].filter(e=>{const r=e.getBoundingClientRect();return r.width>80&&r.height>80&&getComputedStyle(e).visibility!=='hidden'});const e=candidates.find(e=>e.tagName==='CANVAS')||candidates[0]||document.body;const r=e.getBoundingClientRect();return {x:Math.max(0,r.x),y:Math.max(0,r.y),width:Math.min(r.width,1920-Math.max(0,r.x)),height:Math.min(r.height,1080-Math.max(0,r.y)),canvas:e.tagName==='CANVAS'}}''');box=target
