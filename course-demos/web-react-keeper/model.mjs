@@ -1,0 +1,5 @@
+export function parseNotes(raw){const value=JSON.parse(raw);if(!Array.isArray(value)||value.some(n=>!n||typeof n.id!=='string'||typeof n.title!=='string'||typeof n.body!=='string')||new Set(value.map(n=>n.id)).size!==value.length)throw new Error('Invalid saved notes');return value}
+function fields(title,body){if(typeof title!=='string'||!title.trim()||title.trim().length>100||typeof body!=='string'||!body.trim()||body.trim().length>5000)throw new Error('Add a title (up to 100 characters) and note (up to 5000 characters).');return{title:title.trim(),body:body.trim()}}
+export function newNote(title,body,id=crypto.randomUUID()){return{id,...fields(title,body)}}
+export function editNote(notes,id,title,body){if(!notes.some(n=>n.id===id))throw new Error('Note no longer exists');const change=fields(title,body);return notes.map(n=>n.id===id?{...n,...change}:n)}
+export function filterNotes(notes,query){const q=query.trim().toLocaleLowerCase();return notes.filter(n=>(n.title+' '+n.body).toLocaleLowerCase().includes(q))}

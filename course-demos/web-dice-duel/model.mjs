@@ -1,0 +1,1 @@
+export function compare(a,b){if(![a,b].every(n=>Number.isInteger(n)&&n>=1&&n<=6))throw new RangeError('Dice must be integers from 1 to 6');return a===b?0:a>b?1:2}export function roll(rng=Math.random){return Math.floor(rng()*6)+1}
