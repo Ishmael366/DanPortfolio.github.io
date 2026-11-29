@@ -1,0 +1,40 @@
+{
+  "kind": "Report data presentation",
+  "src": "assets/project-presentations/project-cricket-data-presentation.mp4",
+  "source": "https://raw.githubusercontent.com/Ishmael366/PowerBI/main/Projects/Cricket.pbix",
+  "width": 1920,
+  "height": 1080,
+  "audio": false,
+  "source_table": "fact_batting_summary",
+  "source_rows": 699,
+  "source_fields": [
+    "match_id",
+    "match",
+    "out",
+    "runs",
+    "balls",
+    "fours",
+    "sixes",
+    "SR",
+    "boundary runs",
+    "team",
+    "battingPos",
+    "batsmanName"
+  ],
+  "source_tables": 6,
+  "report_pages": [
+    "Project - Sportan",
+    "New Anchors / Middle Order",
+    "New Finisher / Lower Order Anchor",
+    "New All Rounders / Lower Middle Order",
+    "New Specialist Fast Bowlers / Tail End",
+    "New Final12",
+    "Batters-  player details by match All Rounder",
+    "All Rounder /Low",
+    "Bowler- player details by match All Rounder",
+    "Duplicate of Batters-  player details by match All Rounder"
+  ],
+  "report_visuals": 290,
+  "metric": "runs",
+  "category": "team"
+}
