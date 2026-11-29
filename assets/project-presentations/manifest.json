@@ -818,5 +818,901 @@
     "audio": false,
     "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-react-tetris-finished.html",
     "src": "assets/project-presentations/project-game-react-tetris-finished-game-v2.mp4"
+  },
+  "project-unreal-0a208c359a": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "k-zMkzmduqI",
+    "src": "https://www.youtube-nocookie.com/embed/k-zMkzmduqI",
+    "source": "https://www.youtube.com/watch?v=k-zMkzmduqI",
+    "source_start_seconds": 15560,
+    "end_seconds": 15568,
+    "crop_1280": [
+      300,
+      115,
+      690,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-593a68013a": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "k-zMkzmduqI",
+    "src": "https://www.youtube-nocookie.com/embed/k-zMkzmduqI",
+    "source": "https://www.youtube.com/watch?v=k-zMkzmduqI",
+    "source_start_seconds": 6435,
+    "end_seconds": 6443,
+    "crop_1280": [
+      12,
+      115,
+      920,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-ce9e554688": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "k-zMkzmduqI",
+    "src": "https://www.youtube-nocookie.com/embed/k-zMkzmduqI",
+    "source": "https://www.youtube.com/watch?v=k-zMkzmduqI",
+    "source_start_seconds": 17620,
+    "end_seconds": 17628,
+    "crop_1280": [
+      100,
+      120,
+      900,
+      350
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-c7e6cdcfe4": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "k-zMkzmduqI",
+    "src": "https://www.youtube-nocookie.com/embed/k-zMkzmduqI",
+    "source": "https://www.youtube.com/watch?v=k-zMkzmduqI",
+    "source_start_seconds": 7300,
+    "end_seconds": 7308,
+    "crop_1280": [
+      300,
+      115,
+      690,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-28df7185ad": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "k-zMkzmduqI",
+    "src": "https://www.youtube-nocookie.com/embed/k-zMkzmduqI",
+    "source": "https://www.youtube.com/watch?v=k-zMkzmduqI",
+    "source_start_seconds": 5660,
+    "end_seconds": 5668,
+    "crop_1280": [
+      12,
+      115,
+      920,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-9467331239": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "1XjgLKrb4_M",
+    "src": "https://www.youtube-nocookie.com/embed/1XjgLKrb4_M",
+    "source": "https://www.youtube.com/watch?v=1XjgLKrb4_M",
+    "source_start_seconds": 8660,
+    "end_seconds": 8668,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-b31e9fec3f": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "1XjgLKrb4_M",
+    "src": "https://www.youtube-nocookie.com/embed/1XjgLKrb4_M",
+    "source": "https://www.youtube.com/watch?v=1XjgLKrb4_M",
+    "source_start_seconds": 9230,
+    "end_seconds": 9238,
+    "crop_1280": [
+      12,
+      115,
+      984,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-target-practice": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "1XjgLKrb4_M",
+    "src": "https://www.youtube-nocookie.com/embed/1XjgLKrb4_M",
+    "source": "https://www.youtube.com/watch?v=1XjgLKrb4_M",
+    "source_start_seconds": 9245,
+    "end_seconds": 9253,
+    "crop_1280": [
+      12,
+      115,
+      984,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-a1345341ae": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "uyp1I4HJJBg",
+    "src": "https://www.youtube-nocookie.com/embed/uyp1I4HJJBg",
+    "source": "https://www.youtube.com/watch?v=uyp1I4HJJBg",
+    "source_start_seconds": 10600,
+    "end_seconds": 10608,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-0ff416fce5": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "1XjgLKrb4_M",
+    "src": "https://www.youtube-nocookie.com/embed/1XjgLKrb4_M",
+    "source": "https://www.youtube.com/watch?v=1XjgLKrb4_M",
+    "source_start_seconds": 9230,
+    "end_seconds": 9238,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-fps-game": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "0mgm16ki8zM",
+    "src": "https://www.youtube-nocookie.com/embed/0mgm16ki8zM",
+    "source": "https://www.youtube.com/watch?v=0mgm16ki8zM",
+    "source_start_seconds": 465,
+    "end_seconds": 473,
+    "crop_1280": [
+      300,
+      115,
+      690,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-3b20331e65": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "jbElUBw8M2E",
+    "src": "https://www.youtube-nocookie.com/embed/jbElUBw8M2E",
+    "source": "https://www.youtube.com/watch?v=jbElUBw8M2E",
+    "source_start_seconds": 4360,
+    "end_seconds": 4368,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-19c23e0607": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "_a6kcSP8R1Y",
+    "src": "https://www.youtube-nocookie.com/embed/_a6kcSP8R1Y",
+    "source": "https://www.youtube.com/watch?v=_a6kcSP8R1Y",
+    "source_start_seconds": 15300,
+    "end_seconds": 15308,
+    "crop_1280": [
+      12,
+      115,
+      984,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-09585f9fb6": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "gQmiqmxJMtA",
+    "src": "https://www.youtube-nocookie.com/embed/gQmiqmxJMtA",
+    "source": "https://www.youtube.com/watch?v=gQmiqmxJMtA",
+    "source_start_seconds": 17570,
+    "end_seconds": 17578,
+    "crop_1280": [
+      300,
+      115,
+      690,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-405e589df1": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "a0qNO6_xPx0",
+    "src": "https://www.youtube-nocookie.com/embed/a0qNO6_xPx0",
+    "source": "https://www.youtube.com/watch?v=a0qNO6_xPx0",
+    "source_start_seconds": 15800,
+    "end_seconds": 15808,
+    "crop_1280": [
+      420,
+      180,
+      560,
+      290
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-7ea16c982c": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "bY6Nl-OEhSo",
+    "src": "https://www.youtube-nocookie.com/embed/bY6Nl-OEhSo",
+    "source": "https://www.youtube.com/watch?v=bY6Nl-OEhSo",
+    "source_start_seconds": 20,
+    "end_seconds": 28,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-88954200f5": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "-0iVLPVyvFQ",
+    "src": "https://www.youtube-nocookie.com/embed/-0iVLPVyvFQ",
+    "source": "https://www.youtube.com/watch?v=-0iVLPVyvFQ",
+    "source_start_seconds": 1450,
+    "end_seconds": 1458,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-cd79e8b4b5": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "3P1A73Ghisw",
+    "src": "https://www.youtube-nocookie.com/embed/3P1A73Ghisw",
+    "source": "https://www.youtube.com/watch?v=3P1A73Ghisw",
+    "source_start_seconds": 20070,
+    "end_seconds": 20078,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-4f62c0f045": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "0mgm16ki8zM",
+    "src": "https://www.youtube-nocookie.com/embed/0mgm16ki8zM",
+    "source": "https://www.youtube.com/watch?v=0mgm16ki8zM",
+    "source_start_seconds": 465,
+    "end_seconds": 473,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-9c68e8c514": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "SOjZTmOMGcY",
+    "src": "https://www.youtube-nocookie.com/embed/SOjZTmOMGcY",
+    "source": "https://www.youtube.com/watch?v=SOjZTmOMGcY",
+    "source_start_seconds": 55,
+    "end_seconds": 63,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-387e0f5ebf": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "6UlU_FsicK8",
+    "src": "https://www.youtube-nocookie.com/embed/6UlU_FsicK8",
+    "source": "https://www.youtube.com/watch?v=6UlU_FsicK8",
+    "source_start_seconds": 10310,
+    "end_seconds": 10318,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-22c65fe6f0": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "iHwo167cDDg",
+    "src": "https://www.youtube-nocookie.com/embed/iHwo167cDDg",
+    "source": "https://www.youtube.com/watch?v=iHwo167cDDg",
+    "source_start_seconds": 5200,
+    "end_seconds": 5208,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-033adc2085": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "1XjgLKrb4_M",
+    "src": "https://www.youtube-nocookie.com/embed/1XjgLKrb4_M",
+    "source": "https://www.youtube.com/watch?v=1XjgLKrb4_M",
+    "source_start_seconds": 9230,
+    "end_seconds": 9238,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-compass-radar": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "sAuxSt6PvKo",
+    "src": "https://www.youtube-nocookie.com/embed/sAuxSt6PvKo",
+    "source": "https://www.youtube.com/watch?v=sAuxSt6PvKo",
+    "source_start_seconds": 65,
+    "end_seconds": 73,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-ccfc152dd3": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "EIeYSKaxEQ4",
+    "src": "https://www.youtube-nocookie.com/embed/EIeYSKaxEQ4",
+    "source": "https://www.youtube.com/watch?v=EIeYSKaxEQ4",
+    "source_start_seconds": 805,
+    "end_seconds": 813,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-181951d8a0": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "ZGQoo9frBUA",
+    "src": "https://www.youtube-nocookie.com/embed/ZGQoo9frBUA",
+    "source": "https://www.youtube.com/watch?v=ZGQoo9frBUA",
+    "source_start_seconds": 995,
+    "end_seconds": 1003,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-d10e4e058e": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "ZGQoo9frBUA",
+    "src": "https://www.youtube-nocookie.com/embed/ZGQoo9frBUA",
+    "source": "https://www.youtube.com/watch?v=ZGQoo9frBUA",
+    "source_start_seconds": 995,
+    "end_seconds": 1003,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unreal-638db94c48": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "ITCWa3oLNAQ",
+    "src": "https://www.youtube-nocookie.com/embed/ITCWa3oLNAQ",
+    "source": "https://www.youtube.com/watch?v=ITCWa3oLNAQ",
+    "source_start_seconds": 6920,
+    "end_seconds": 6928,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-recovered-advanced-combat": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "n6fxTki84_8",
+    "src": "https://www.youtube-nocookie.com/embed/n6fxTki84_8",
+    "source": "https://www.youtube.com/watch?v=n6fxTki84_8",
+    "source_start_seconds": 2040,
+    "end_seconds": 2048,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-recovered-action-rpg-study": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "poywbRdgSrw",
+    "src": "https://www.youtube-nocookie.com/embed/poywbRdgSrw",
+    "source": "https://www.youtube.com/watch?v=poywbRdgSrw",
+    "source_start_seconds": 1140,
+    "end_seconds": 1148,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-recovered-jrpg-study": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "DpDfXjOwLsU",
+    "src": "https://www.youtube-nocookie.com/embed/DpDfXjOwLsU",
+    "source": "https://www.youtube.com/watch?v=DpDfXjOwLsU",
+    "source_start_seconds": 1430,
+    "end_seconds": 1438,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-recovered-monster-rpg-source": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "_Pm16a18zy8",
+    "src": "https://www.youtube-nocookie.com/embed/_Pm16a18zy8",
+    "source": "https://www.youtube.com/watch?v=_Pm16a18zy8",
+    "source_start_seconds": 25,
+    "end_seconds": 33,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unity-3d-c59c11a631": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "Mm_zBHw6Unw",
+    "src": "https://www.youtube-nocookie.com/embed/Mm_zBHw6Unw",
+    "source": "https://www.youtube.com/watch?v=Mm_zBHw6Unw",
+    "source_start_seconds": 700,
+    "end_seconds": 708,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unity-3d-aa565e6e5c": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "RRvUWx0AivI",
+    "src": "https://www.youtube-nocookie.com/embed/RRvUWx0AivI",
+    "source": "https://www.youtube.com/watch?v=RRvUWx0AivI",
+    "source_start_seconds": 3303,
+    "end_seconds": 3311,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unity-3d-9602e0d55d": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "G9BdFZ2MCXc",
+    "src": "https://www.youtube-nocookie.com/embed/G9BdFZ2MCXc",
+    "source": "https://www.youtube.com/watch?v=G9BdFZ2MCXc",
+    "source_start_seconds": 1100,
+    "end_seconds": 1108,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unity-3d-49f605d033": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "pZ45O2hg_30",
+    "src": "https://www.youtube-nocookie.com/embed/pZ45O2hg_30",
+    "source": "https://www.youtube.com/watch?v=pZ45O2hg_30",
+    "source_start_seconds": 11900,
+    "end_seconds": 11908,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unity-3d-c82900d87c": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "fSTQoClEAEQ",
+    "src": "https://www.youtube-nocookie.com/embed/fSTQoClEAEQ",
+    "source": "https://www.youtube.com/watch?v=fSTQoClEAEQ",
+    "source_start_seconds": 3500,
+    "end_seconds": 3508,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unity-3d-c4e2365020": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "Yrx-tu704Ys",
+    "src": "https://www.youtube-nocookie.com/embed/Yrx-tu704Ys",
+    "source": "https://www.youtube.com/watch?v=Yrx-tu704Ys",
+    "source_start_seconds": 40,
+    "end_seconds": 48,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unity-3d-771661c9d5": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "CTWvAwSw98Q",
+    "src": "https://www.youtube-nocookie.com/embed/CTWvAwSw98Q",
+    "source": "https://www.youtube.com/watch?v=CTWvAwSw98Q",
+    "source_start_seconds": 29350,
+    "end_seconds": 29358,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unity-3d-ffc63e840f": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "WYfM3JyAVeM",
+    "src": "https://www.youtube-nocookie.com/embed/WYfM3JyAVeM",
+    "source": "https://www.youtube.com/watch?v=WYfM3JyAVeM",
+    "source_start_seconds": 2800,
+    "end_seconds": 2808,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unity-3d-8c5a6ea19e": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "ehDRTdRGd1w",
+    "src": "https://www.youtube-nocookie.com/embed/ehDRTdRGd1w",
+    "source": "https://www.youtube.com/watch?v=ehDRTdRGd1w",
+    "source_start_seconds": 10000,
+    "end_seconds": 10008,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-unity-3d-88d7a3a035": {
+    "kind": "Source tutorial excerpt",
+    "provider": "youtube",
+    "video_id": "ehDRTdRGd1w",
+    "src": "https://www.youtube-nocookie.com/embed/ehDRTdRGd1w",
+    "source": "https://www.youtube.com/watch?v=ehDRTdRGd1w",
+    "source_start_seconds": 12000,
+    "end_seconds": 12008,
+    "crop_1280": [
+      260,
+      115,
+      730,
+      320
+    ],
+    "width": 1280,
+    "height": 720,
+    "audio": false,
+    "reviewed_game_or_scene": true
+  },
+  "project-game-space-invaders-deluxe": {
+    "src": "assets/project-presentations/project-game-space-invaders-deluxe-cloud-game.mp4",
+    "width": 1024,
+    "height": 576,
+    "seconds": 11.6,
+    "kind": "Actual published project recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-space-invaders-deluxe.html"
+  },
+  "project-project-javascript-calculator": {
+    "src": "assets/project-presentations/project-project-javascript-calculator-cloud-game.mp4",
+    "width": 470,
+    "height": 628,
+    "seconds": 7.7,
+    "kind": "Actual published project recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/project-javascript-calculator-demo.html"
+  },
+  "project-project-cpp-course-lab": {
+    "src": "assets/project-presentations/project-project-cpp-course-lab-cloud-game.mp4",
+    "width": 1400,
+    "height": 826,
+    "seconds": 7.9,
+    "kind": "Actual published project recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/project-cpp-course-lab-demo.html"
+  },
+  "project-game-battleships": {
+    "src": "assets/project-presentations/project-game-battleships-cloud-game.mp4",
+    "width": 1920,
+    "height": 900,
+    "seconds": 10.9,
+    "kind": "Actual published project recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-battleships.html"
+  },
+  "project-game-kubowania--connect-four": {
+    "src": "assets/project-presentations/project-game-kubowania--connect-four-cloud-game.mp4",
+    "width": 142,
+    "height": 122,
+    "seconds": 9.1,
+    "kind": "Actual published project recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-connect-four.html"
+  },
+  "project-game-kubowania--tetris-basic": {
+    "src": "assets/project-presentations/project-game-kubowania--tetris-basic-cloud-game.mp4",
+    "width": 200,
+    "height": 400,
+    "seconds": 11.3,
+    "kind": "Actual published project recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-tetris-basic.html"
+  },
+  "project-game-kubowania--zelda-js": {
+    "src": "assets/project-presentations/project-game-kubowania--zelda-js-cloud-game.mp4",
+    "width": 480,
+    "height": 432,
+    "seconds": 11.5,
+    "kind": "Actual published project recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-zelda-js.html"
+  },
+  "project-game-python-minesweeper": {
+    "src": "assets/project-presentations/project-game-python-minesweeper-cloud-game.mp4",
+    "width": 1000,
+    "height": 994,
+    "seconds": 19.2,
+    "kind": "Actual published project recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/game-python-minesweeper.html"
+  },
+  "project-unity-3d-68e4acc31f": {
+    "src": "assets/project-presentations/project-unity-3d-68e4acc31f-cloud-game.mp4",
+    "width": 960,
+    "height": 600,
+    "seconds": 106.8,
+    "kind": "Actual published project recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/unity-demos/unity-3d-68e4acc31f/index.html"
+  },
+  "project-unity-3d-c86e65c87f": {
+    "src": "assets/project-presentations/project-unity-3d-c86e65c87f-cloud-game.mp4",
+    "width": 1230,
+    "height": 690,
+    "seconds": 19.4,
+    "kind": "Actual published project recording",
+    "audio": false,
+    "source": "https://ishmael366.github.io/DanPortfolio.github.io/unity-snowboard-descent.html"
+  },
+  "project-cricket": {
+    "kind": "Report data presentation",
+    "src": "assets/project-presentations/project-cricket-data-presentation.mp4",
+    "source": "https://github.com/Ishmael366/PowerBI/blob/main/Projects/Cricket.pbix",
+    "width": 1920,
+    "height": 1080,
+    "audio": false
   }
 }
