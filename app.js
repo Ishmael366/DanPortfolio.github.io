@@ -48,7 +48,7 @@
       searchable: normalize(`${element.textContent} ${element.dataset.skills?.replaceAll('|', ' ') ?? ''}`),
     }));
     const sizePicker = find('#page-size');
-    let pageSize = Number(catalog.dataset.pageSize) || 7;
+    let pageSize = Number(catalog.dataset.pageSize) || 12;
     const linkedIndex = cards.findIndex((card) => `#${card.element.id}` === location.hash);
     let page = linkedIndex < 0 ? 1 : Math.floor(linkedIndex / pageSize) + 1;
     let pages = 1;

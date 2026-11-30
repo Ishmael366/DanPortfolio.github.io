@@ -10,8 +10,8 @@
 <link href="styles.css" rel="stylesheet"/><link href="topics.css?v=ef6e8e593db9" rel="stylesheet"/>
 <link href="dark.css" rel="stylesheet"/><link href="collection-dark.css" rel="stylesheet"/>
 <link href="project-overview.css" rel="stylesheet"/>
-<script defer="" src="app.js?v=27723c1b8193"></script>
-</head>
+<script defer="" src="app.js?v=cb8fa4d7c126"></script>
+<style id="course-catalog-style">#project-grid.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}[data-catalog] .catalog-controls:not([hidden]){display:grid;grid-template-columns:minmax(120px,.7fr) minmax(150px,1fr) minmax(150px,1fr) minmax(220px,1.5fr);gap:16px;align-items:end}[data-catalog] .catalog-controls .work-search{min-width:0}@media(max-width:980px){#project-grid.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}[data-catalog] .catalog-controls:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){#project-grid.topic-grid{grid-template-columns:1fr}[data-catalog] .catalog-controls:not([hidden]){grid-template-columns:1fr}}</style></head>
 <body class="topic-page" data-theme="politics">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
@@ -36,10 +36,10 @@
 <a class="tabs-home" href="index.html#work">← All topics</a>
 <a aria-current="page" href="politics.html">Politics &amp; Business</a><a href="sports.html">Sports &amp; Games</a><a href="entertainment.html">Entertainment &amp; Videos</a>
 </nav>
-<section aria-labelledby="project-list-title" class="section-shell topic-page-body" data-catalog="" id="project-browser">
+<section aria-labelledby="project-list-title" class="section-shell topic-page-body" data-catalog="" data-page-size="12" id="project-browser">
 <div class="catalog-header">
 <h2 id="project-list-title" tabindex="-1">Projects</h2>
-<div class="catalog-controls" hidden="">
+<div class="catalog-controls" hidden=""><div class="catalog-filter"><label for="page-size">Items per page</label><select id="page-size"><option selected="" value="12">12</option><option value="24">24</option><option value="48">48</option><option value="all">All projects</option></select></div>
 <div class="catalog-filter"><label for="tool-filter">Tool</label><select id="tool-filter"><option value="">All tools</option><option value="Beautiful Soup">Beautiful Soup</option><option value="CSV">CSV</option><option value="Excel">Excel</option><option value="Pandas">Pandas</option><option value="Power BI">Power BI</option><option value="Python">Python</option><option value="SQL">SQL</option><option value="Seaborn">Seaborn</option><option value="Tableau">Tableau</option><option value="CSS">CSS</option><option value="Flask">Flask</option><option value="HTML">HTML</option><option value="JavaScript">JavaScript</option><option value="Node.js">Node.js</option><option value="React">React</option><option value="SQLAlchemy">SQLAlchemy</option><option value="Tk">Tk</option><option value="Express">Express</option><option value="Motoko">Motoko</option></select></div>
 <div class="catalog-filter"><label for="skill-filter">Skill area</label><select id="skill-filter"><option value="">All skill areas</option><option value="Infrastructure">Infrastructure</option><option value="Transport">Transport</option><option value="Graphics">Graphics</option><option value="Community">Community</option><option value="Health">Health</option><option value="Athletics">Athletics</option><option value="Modeling">Modeling</option><option value="Art">Art</option><option value="Ecology">Ecology</option><option value="Emergencies">Emergencies</option><option value="Production">Production</option><option value="Composition">Composition</option></select></div>
 <div class="work-search">
